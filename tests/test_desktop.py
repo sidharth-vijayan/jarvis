@@ -66,7 +66,8 @@ def demo():
 
         # Reminders: past times refused; a due reminder is delivered exactly once.
         assert run("set_reminder", text="x", when="2020-01-01T10:00", repeat="none").ok is False
-        assert run("set_reminder", text="x", when="tomorrow", repeat="none").ok is False
+        assert run("set_reminder", text="x", when="sometime", repeat="none").ok is False
+        assert "Reminder set for" in run("set_reminder", text="x", when="tomorrow 9am", repeat="none").text
         soon = (datetime.now() + timedelta(minutes=5)).isoformat(timespec="minutes")
         assert run("set_reminder", text="call the bank", when=soon, repeat="none").ok
         assert "call the bank" in run("list_reminders").text

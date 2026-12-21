@@ -16,13 +16,21 @@ def main():
     assert web._parse_lite(LITE) == [{"title": "A & B", "url": "https://a.example/x", "snippet": "First snippet"}]
     assert web._parse_yahoo(YAHOO) == [{"title": "2026 RACE RESULTS", "url": "https://www.f1.com/results", "snippet": "Norris wins"}]
 
-    def handler(request):  # both DuckDuckGo pages answer with the puzzle; Yahoo answers properly
+    def yahoo_ok(request):  # Yahoo answers: its results are used
         return httpx.Response(200, text=YAHOO if "yahoo" in request.url.host else CHALLENGE)
 
-    async def run():
+    def all_blocked(request):  # Yahoo errors on every address and DuckDuckGo shows its puzzle: an error, not silence
+        return httpx.Response(500, text="INKApi Error") if "yahoo" in request.url.host else httpx.Response(200, text=CHALLENGE)
+
+    async def run(handler):
         async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
             return await web.search(client, "f1")
-    assert asyncio.run(run())[0]["url"] == "https://www.f1.com/results"
+    assert asyncio.run(run(yahoo_ok))[0]["url"] == "https://www.f1.com/results"
+    try:
+        asyncio.run(run(all_blocked))
+        raise AssertionError("every engine failed, yet no error was raised")
+    except httpx.HTTPStatusError:
+        pass
     print("search parsers OK")
 
 

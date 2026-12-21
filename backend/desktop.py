@@ -268,16 +268,70 @@ async def move_file(source: str, destination: str) -> Result:
 
 # ---- Reminders ------------------------------------------------------------------------------------
 
+WEEKDAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+PARTS_OF_DAY = {"morning": (9, 0), "noon": (12, 0), "midday": (12, 0), "afternoon": (15, 0), "evening": (18, 0),
+                "tonight": (21, 0), "night": (21, 0), "midnight": (0, 0)}
+
+
+def parse_when(when: str, now: datetime) -> datetime | None:
+    """A reminder time from ISO ("2026-11-14T17:00") or everyday words ("tomorrow 6pm", "in 2 hours", "friday 9:30
+    am", "tonight", "at 5"). A small model often cannot turn "tomorrow" into a date itself, so the words are parsed
+    here. Returns None if it cannot tell."""
+    text = when.strip().lower()
+    try:
+        return datetime.fromisoformat(when.strip()).replace(tzinfo=None)
+    except ValueError:
+        pass
+    m = re.search(r"\bin\s+(\d+|an?|one|half an?)\s*(minute|min|hour|hr|day)s?\b", text)
+    if m:
+        n = {"a": 1, "an": 1, "one": 1}.get(m[1], 0.5 if m[1].startswith("half") else None)
+        n = n if n is not None else int(m[1])
+        unit = {"min": "minutes", "minute": "minutes", "hour": "hours", "hr": "hours", "day": "days"}[m[2]]
+        return now + timedelta(**{unit: n})
+    day, explicit_day = now.date(), False
+    if "day after tomorrow" in text:
+        day, explicit_day = day + timedelta(days=2), True
+    elif "tomorrow" in text:
+        day, explicit_day = day + timedelta(days=1), True
+    elif "today" in text or "tonight" in text:
+        explicit_day = True
+    else:
+        for i, name in enumerate(WEEKDAYS):
+            if re.search(rf"\b{name}\b", text):
+                ahead = (i - now.weekday()) % 7 or 7  # "friday" said on a Friday means next Friday
+                day, explicit_day = day + timedelta(days=ahead), True
+    t = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)?(?=\s|$|[^\w:])", re.sub(r"\b\d{4}-\d{2}-\d{2}\b", "", text))
+    if t and (t[2] or t[3] or re.search(rf"\bat\s+{t[1]}\b", text) or explicit_day):
+        hour, minute = int(t[1]), int(t[2] or 0)
+        if t[3] and t[3][0] == "p" and hour < 12:
+            hour += 12
+        elif t[3] and t[3][0] == "a" and hour == 12:
+            hour = 0
+        elif not t[3] and ("evening" in text or "night" in text) and hour < 12:
+            hour += 12
+        if hour > 23 or minute > 59:
+            return None
+    else:
+        part = next((p for p in PARTS_OF_DAY if re.search(rf"\b{p}\b", text)), None)
+        if part is None and not explicit_day:
+            return None
+        hour, minute = PARTS_OF_DAY.get(part, (9, 0))  # a day with no time: 9 in the morning
+    due = datetime.combine(day, datetime.min.time()).replace(hour=hour, minute=minute)
+    if due <= now and not explicit_day:  # "at 6pm" said after 6pm means tomorrow
+        due += timedelta(days=1)
+    return due
+
+
 @tool("Set a reminder, once or repeating. JARVIS speaks it if its window is open, or shows a Windows notification.",
       label=lambda a: f'Setting a reminder: {a.get("text", "")}',
       text="What to remind the user about",
-      when="Date and time of the (first) reminder in ISO format, for example 2026-11-14T17:00",
+      when="When, in the user's own words (for example: tomorrow 6pm, in 2 hours, friday 9am, tonight) or as "
+           "2026-11-14T17:00. Do not work out the date yourself",
       repeat="How often it repeats. One of: none, daily, weekdays, weekly")
 async def set_reminder(text: str, when: str, repeat: str) -> Result:
-    try:
-        due = datetime.fromisoformat(when).replace(tzinfo=None)
-    except ValueError:
-        return Result(f'"{when}" is not a valid date and time. Use the form 2026-11-14T17:00.', ok=False)
+    due = parse_when(when, datetime.now())
+    if due is None:
+        return Result(f'Could not tell when "{when}" is. Ask the user for a day and time.', ok=False)
     if due < datetime.now():
         return Result(f"{due:%Y-%m-%d %H:%M} is in the past. It is now {datetime.now():%Y-%m-%d %H:%M}.", ok=False)
     repeat = repeat.lower() if repeat.lower() in db.REPEATS else ""

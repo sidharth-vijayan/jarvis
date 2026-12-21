@@ -61,6 +61,9 @@ python -m venv .venv
 Allow the microphone, then say **"Hey JARVIS"**. Gmail, Calendar and GitHub connect from Settings.
 For the smarter (slower) Advanced mode, also run `ollama pull qwen3.5:9b`.
 
+**[Read the full guide](docs/GUIDE.md)**: how it works inside, everything you can say, connecting your
+accounts, customising it, and troubleshooting.
+
 ---
 
 <sub>3D graph by [3d-force-graph](https://github.com/vasturiano/3d-force-graph) (MIT).</sub>

@@ -105,7 +105,8 @@ async def web_search(query: str) -> Result:
     elif rest:
         lines.append("\nOther results, NOT opened (snippets only):")
     lines += [f"- {r['title']} ({r['url']}): {r['snippet']}" for r in rest]
-    return Result(UNTRUSTED + "\n".join(lines), [{"title": p["title"], "url": p["url"]} for p in pages])
+    return Result(UNTRUSTED + "\n".join(lines), [{"title": p["title"], "url": p["url"]} for p in pages],
+                  summary=f"Read {len(pages)} page(s)" if pages else f"Only search snippets for \"{query}\"")
 
 
 @tool("Latest news headlines from Google News, with source and time. Use for any news request: 'latest news', "

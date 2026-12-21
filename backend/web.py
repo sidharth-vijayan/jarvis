@@ -125,22 +125,27 @@ def _parse_yahoo(page: str) -> list[dict]:
     return results
 
 
-# Tried in order. Each sometimes answers automated requests with a "prove you're human" page instead of
-# results, especially after many searches in a row; the next one is tried when a page gives no results.
-ENGINES = (("POST", "https://html.duckduckgo.com/html/", "q", _parse_html),
-           ("POST", "https://lite.duckduckgo.com/lite/", "q", _parse_lite),
-           ("GET", "https://search.yahoo.com/search", "p", _parse_yahoo))
+# Tried in order until one returns results. None of these has an official free API, so each can refuse an
+# automated request now and then. Measured on 2026-12-21: Yahoo returns a server error about half the time, in
+# bursts that pass within seconds, so it is tried on three of its addresses with short pauses; DuckDuckGo had
+# shown a "prove you're human" page to this laptop for weeks. (Wikipedia's API was tried as a last resort: it
+# refuses automated clients that do not send contact details, which JARVIS does not send on the user's behalf.)
+ENGINES = (("GET", "https://search.yahoo.com/search", "p", _parse_yahoo),
+           ("GET", "https://in.search.yahoo.com/search", "p", _parse_yahoo),
+           ("GET", "https://uk.search.yahoo.com/search", "p", _parse_yahoo),
+           ("POST", "https://html.duckduckgo.com/html/", "q", _parse_html),
+           ("POST", "https://lite.duckduckgo.com/lite/", "q", _parse_lite))
 
 
 async def search(client: httpx.AsyncClient, query: str, limit: int = 6) -> list[dict]:
     """Web results as [{title, url, snippet}]. Raises httpx.HTTPError only if every engine fails."""
-    results, error = [], None
-    for method, endpoint, field, parse in ENGINES:
+    error = None
+    for i, (method, endpoint, field, parse) in enumerate(ENGINES):
+        if i:
+            await asyncio.sleep(0.4)  # Yahoo's error bursts pass within seconds
         try:
-            for attempt in range(2):  # one retry: these pages give the odd server error
-                r = await (client.post(endpoint, data={field: query}) if method == "POST" else client.get(endpoint, params={field: query}))
-                if r.status_code < 500:
-                    break
+            r = await (client.post(endpoint, data={field: query}) if method == "POST"
+                       else client.get(endpoint, params={field: query}))
             r.raise_for_status()
         except httpx.HTTPError as e:
             error = e
