@@ -1,0 +1,645 @@
+{
+ "model": "gemma4:e4b-it-q4_K_M",
+ "mode": "fast",
+ "os": "Windows-11-10.0.26300-SP0",
+ "warm": [
+  {
+   "kind": "local tool",
+   "prompt": "Remind me to call the bank on Friday at 11am",
+   "ttft": 8.52,
+   "total": 8.73,
+   "tools": [
+    "set_reminder"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "web search",
+   "prompt": "When is the next solar eclipse?",
+   "ttft": 10.8,
+   "total": 11.22,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "chat",
+   "prompt": "How are you today?",
+   "ttft": 0.75,
+   "total": 0.99,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Why is the sky blue? Keep it short",
+   "ttft": 11.94,
+   "total": 12.4,
+   "tools": [
+    "web_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Tell me a joke",
+   "ttft": 3.65,
+   "total": 4.0,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What is machine learning, briefly?",
+   "ttft": 17.16,
+   "total": 17.43,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "chat",
+   "prompt": "What is the boiling point of water?",
+   "ttft": 12.43,
+   "total": 12.8,
+   "tools": [
+    "web_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "List my upcoming reminders",
+   "ttft": 1.63,
+   "total": 1.88,
+   "tools": [
+    "list_reminders"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "news",
+   "prompt": "Cricket news today",
+   "ttft": 4.85,
+   "total": 6.77,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What is a binary search?",
+   "ttft": 6.55,
+   "total": 6.95,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "web search",
+   "prompt": "How much does a PS5 cost in India?",
+   "ttft": 5.16,
+   "total": 10.86,
+   "tools": [
+    "web_search",
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Remind me to pay rent tomorrow at 9am",
+   "ttft": 2.15,
+   "total": 2.31,
+   "tools": [
+    "set_reminder"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Write one line of motivation for me",
+   "ttft": 0.69,
+   "total": 0.88,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Good morning!",
+   "ttft": 0.71,
+   "total": 0.81,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What's 23 times 7?",
+   "ttft": 0.69,
+   "total": 0.78,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Give me two tips for better sleep",
+   "ttft": 5.6,
+   "total": 6.46,
+   "tools": [
+    "web_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "What reminders do I have?",
+   "ttft": 1.75,
+   "total": 2.06,
+   "tools": [
+    "list_reminders"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "What did we discuss earlier about gravity?",
+   "ttft": 1.69,
+   "total": 2.0,
+   "tools": [
+    "recall_conversations"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What is a black hole in one sentence?",
+   "ttft": 12.18,
+   "total": 12.53,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Which sites are you monitoring?",
+   "ttft": 2.58,
+   "total": 2.79,
+   "tools": [
+    "list_watches"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "web search",
+   "prompt": "What is the current price of gold in India?",
+   "ttft": 7.13,
+   "total": 7.37,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "web search",
+   "prompt": "Who won the most recent Formula 1 race?",
+   "ttft": 6.48,
+   "total": 6.78,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Look for a file called quarterly unicorn report",
+   "ttft": 2.24,
+   "total": 2.37,
+   "tools": [
+    "search_files"
+   ],
+   "failed": [
+    "search_files"
+   ]
+  },
+  {
+   "kind": "news",
+   "prompt": "Latest Indian news",
+   "ttft": 4.95,
+   "total": 7.45,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Remember that my dog is called Bruno",
+   "ttft": 3.31,
+   "total": 3.54,
+   "tools": [
+    "remember"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Summarize Hamlet in two sentences",
+   "ttft": 2.08,
+   "total": 2.71,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What does CPU stand for?",
+   "ttft": 7.06,
+   "total": 7.26,
+   "tools": [
+    "web_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "news",
+   "prompt": "News about electric cars this week",
+   "ttft": 4.01,
+   "total": 5.84,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "web search",
+   "prompt": "Who is the current CEO of Intel?",
+   "ttft": 7.92,
+   "total": 8.12,
+   "tools": [
+    "web_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Remember that I study computer science",
+   "ttft": 1.85,
+   "total": 2.11,
+   "tools": [
+    "remember"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Do I have any files about zebra migration?",
+   "ttft": 2.44,
+   "total": 2.61,
+   "tools": [
+    "search_files"
+   ],
+   "failed": [
+    "search_files"
+   ]
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Remember that my favourite colour is green",
+   "ttft": 1.58,
+   "total": 1.83,
+   "tools": [
+    "remember"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Remind me to back up my laptop on Sunday at 6pm",
+   "ttft": 3.08,
+   "total": 3.29,
+   "tools": [
+    "set_reminder"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What is the opposite of ancient?",
+   "ttft": 2.42,
+   "total": 2.88,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "news",
+   "prompt": "Top world headlines",
+   "ttft": 6.35,
+   "total": 8.75,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Fix the grammar: she have two cat",
+   "ttft": 2.98,
+   "total": 3.14,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Name three programming languages",
+   "ttft": 3.02,
+   "total": 3.14,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "news",
+   "prompt": "Latest business headlines",
+   "ttft": 4.02,
+   "total": 6.0,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What is the capital of Japan?",
+   "ttft": 8.97,
+   "total": 9.29,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Search our past chats for jokes",
+   "ttft": 6.16,
+   "total": 6.54,
+   "tools": [
+    "recall_conversations"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Every weekday at 8am remind me to plan the day",
+   "ttft": 4.16,
+   "total": 4.38,
+   "tools": [
+    "set_reminder"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "news",
+   "prompt": "AI news this week",
+   "ttft": 4.1,
+   "total": 5.97,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Explain gravity in two sentences",
+   "ttft": 0.92,
+   "total": 1.41,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "web search",
+   "prompt": "What is the population of Dubai?",
+   "ttft": 5.35,
+   "total": 5.71,
+   "tools": [
+    "web_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Give me a name for a coffee shop",
+   "ttft": 1.31,
+   "total": 2.29,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "Explain recursion simply",
+   "ttft": 0.72,
+   "total": 2.83,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Remind me to stretch in 2 hours",
+   "ttft": 1.59,
+   "total": 1.72,
+   "tools": [
+    "set_reminder"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Find a spreadsheet named moon budget",
+   "ttft": 1.66,
+   "total": 1.91,
+   "tools": [
+    "search_files"
+   ],
+   "failed": [
+    "search_files"
+   ]
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Show my pending reminders",
+   "ttft": 1.57,
+   "total": 2.45,
+   "tools": [
+    "list_reminders"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Remind me to drink water in 30 minutes",
+   "ttft": 1.76,
+   "total": 1.88,
+   "tools": [
+    "set_reminder"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "web search",
+   "prompt": "What is the latest stable version of Python?",
+   "ttft": 5.66,
+   "total": 6.01,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "local tool",
+   "prompt": "Did I ask you to remind me about anything?",
+   "ttft": 1.56,
+   "total": 2.37,
+   "tools": [
+    "list_reminders"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "How do I say thank you in Spanish?",
+   "ttft": 5.6,
+   "total": 6.02,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "chat",
+   "prompt": "Who was Isaac Newton, briefly?",
+   "ttft": 5.01,
+   "total": 5.36,
+   "tools": [
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  },
+  {
+   "kind": "chat",
+   "prompt": "Write a haiku about the sea",
+   "ttft": 0.71,
+   "total": 0.96,
+   "tools": [],
+   "failed": []
+  },
+  {
+   "kind": "news",
+   "prompt": "Any news about space this week?",
+   "ttft": 3.03,
+   "total": 4.42,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "news",
+   "prompt": "What's in the UK news today?",
+   "ttft": 3.11,
+   "total": 5.49,
+   "tools": [
+    "news_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "web search",
+   "prompt": "How tall is the Burj Khalifa?",
+   "ttft": 4.29,
+   "total": 4.64,
+   "tools": [
+    "web_search"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "local tool",
+   "prompt": "What pages are you keeping an eye on?",
+   "ttft": 2.14,
+   "total": 2.2,
+   "tools": [
+    "list_watches"
+   ],
+   "failed": []
+  },
+  {
+   "kind": "chat",
+   "prompt": "What is an API in one sentence?",
+   "ttft": 5.03,
+   "total": 14.95,
+   "tools": [
+    "web_search",
+    "web_search",
+    "web_search"
+   ],
+   "failed": [
+    "web_search"
+   ]
+  }
+ ],
+ "warm_run": {
+  "date": "2026-12-30T08:06",
+  "plugged_in": true,
+  "note": "timings recovered from the run's console log (2 decimals)"
+ },
+ "cold": [
+  {
+   "prompt": "Write a haiku about the sea",
+   "ttft": 23.382,
+   "total": 23.669,
+   "tools": [],
+   "failed": [],
+   "tokens": 20
+  },
+  {
+   "prompt": "What is machine learning, briefly?",
+   "error": "llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain c"
+  },
+  {
+   "prompt": "Give me a name for a coffee shop",
+   "ttft": 11.999,
+   "total": 13.241,
+   "tools": [],
+   "failed": [],
+   "tokens": 124
+  }
+ ],
+ "cold_run": {
+  "date": "2026-12-30T08:08",
+  "plugged_in": true
+ }
+}
