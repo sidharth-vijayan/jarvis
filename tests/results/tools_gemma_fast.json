@@ -2,7 +2,7 @@
  "config": "gemma_fast",
  "model": "gemma4:e4b-it-q4_K_M",
  "think": false,
- "date": "2026-12-30T07:47",
+ "date": "2026-12-30T08:31",
  "cases": [
   {
    "tool": "web_search",
@@ -10,10 +10,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.29,
+   "seconds": 0.277,
    "tokens": 23,
-   "eval_ns": 148719000,
-   "prompt_tokens": 3480
+   "eval_ns": 150439000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "web_search",
@@ -21,10 +21,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.407,
+   "seconds": 0.282,
    "tokens": 22,
-   "eval_ns": 248843000,
-   "prompt_tokens": 3481
+   "eval_ns": 127564000,
+   "prompt_tokens": 3641
   },
   {
    "tool": "web_search",
@@ -32,10 +32,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.22,
+   "seconds": 0.269,
    "tokens": 19,
-   "eval_ns": 107916000,
-   "prompt_tokens": 3477
+   "eval_ns": 112809000,
+   "prompt_tokens": 3637
   },
   {
    "tool": "web_search",
@@ -43,10 +43,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.242,
+   "seconds": 0.277,
    "tokens": 24,
-   "eval_ns": 137909000,
-   "prompt_tokens": 3481
+   "eval_ns": 135096000,
+   "prompt_tokens": 3641
   },
   {
    "tool": "news_search",
@@ -54,10 +54,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.224,
+   "seconds": 0.298,
    "tokens": 27,
-   "eval_ns": 137927000,
-   "prompt_tokens": 3476
+   "eval_ns": 150095000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "news_search",
@@ -65,10 +65,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.256,
+   "seconds": 0.291,
    "tokens": 28,
-   "eval_ns": 148706000,
-   "prompt_tokens": 3476
+   "eval_ns": 147174000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "news_search",
@@ -76,10 +76,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.282,
+   "seconds": 0.299,
    "tokens": 28,
-   "eval_ns": 163987000,
-   "prompt_tokens": 3474
+   "eval_ns": 149739000,
+   "prompt_tokens": 3634
   },
   {
    "tool": "news_search",
@@ -87,10 +87,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.242,
+   "seconds": 0.267,
    "tokens": 27,
-   "eval_ns": 127836000,
-   "prompt_tokens": 3473
+   "eval_ns": 130392000,
+   "prompt_tokens": 3633
   },
   {
    "tool": "read_webpage",
@@ -98,10 +98,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.202,
+   "seconds": 0.241,
    "tokens": 24,
-   "eval_ns": 107311000,
-   "prompt_tokens": 3480
+   "eval_ns": 114311000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "read_webpage",
@@ -109,10 +109,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.229,
+   "seconds": 0.283,
    "tokens": 28,
-   "eval_ns": 134318000,
-   "prompt_tokens": 3486
+   "eval_ns": 147226000,
+   "prompt_tokens": 3646
   },
   {
    "tool": "read_webpage",
@@ -120,10 +120,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.383,
+   "seconds": 0.215,
    "tokens": 24,
-   "eval_ns": 122204000,
-   "prompt_tokens": 3484
+   "eval_ns": 117672000,
+   "prompt_tokens": 3644
   },
   {
    "tool": "read_webpage",
@@ -131,10 +131,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.267,
+   "seconds": 0.249,
    "tokens": 24,
-   "eval_ns": 114889000,
-   "prompt_tokens": 3482
+   "eval_ns": 116297000,
+   "prompt_tokens": 3642
   },
   {
    "tool": "open_app",
@@ -142,10 +142,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.183,
+   "seconds": 0.223,
    "tokens": 15,
-   "eval_ns": 75982000,
-   "prompt_tokens": 3470
+   "eval_ns": 82310000,
+   "prompt_tokens": 3630
   },
   {
    "tool": "open_app",
@@ -153,10 +153,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.213,
+   "seconds": 0.194,
    "tokens": 15,
-   "eval_ns": 76724000,
-   "prompt_tokens": 3476
+   "eval_ns": 80658000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "open_app",
@@ -164,10 +164,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.195,
+   "seconds": 0.199,
    "tokens": 16,
-   "eval_ns": 77677000,
-   "prompt_tokens": 3472
+   "eval_ns": 81912000,
+   "prompt_tokens": 3632
   },
   {
    "tool": "open_app",
@@ -175,10 +175,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.157,
+   "seconds": 0.18,
    "tokens": 16,
-   "eval_ns": 75903000,
-   "prompt_tokens": 3472
+   "eval_ns": 80328000,
+   "prompt_tokens": 3632
   },
   {
    "tool": "open_website",
@@ -186,10 +186,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.188,
+   "seconds": 0.245,
    "tokens": 21,
-   "eval_ns": 92007000,
-   "prompt_tokens": 3475
+   "eval_ns": 99189000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "open_website",
@@ -197,10 +197,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.22,
+   "seconds": 0.249,
    "tokens": 19,
-   "eval_ns": 99380000,
-   "prompt_tokens": 3475
+   "eval_ns": 106879000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "open_website",
@@ -208,10 +208,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.229,
+   "seconds": 0.217,
    "tokens": 21,
-   "eval_ns": 101095000,
-   "prompt_tokens": 3482
+   "eval_ns": 101755000,
+   "prompt_tokens": 3642
   },
   {
    "tool": "open_website",
@@ -219,10 +219,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.229,
+   "seconds": 0.213,
    "tokens": 21,
-   "eval_ns": 116534000,
-   "prompt_tokens": 3483
+   "eval_ns": 112671000,
+   "prompt_tokens": 3643
   },
   {
    "tool": "search_files",
@@ -230,10 +230,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.225,
+   "seconds": 0.197,
    "tokens": 18,
-   "eval_ns": 100502000,
-   "prompt_tokens": 3476
+   "eval_ns": 94365000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "search_files",
@@ -241,10 +241,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.211,
+   "seconds": 0.201,
    "tokens": 16,
-   "eval_ns": 81846000,
-   "prompt_tokens": 3476
+   "eval_ns": 77195000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "search_files",
@@ -252,10 +252,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.221,
+   "seconds": 0.231,
    "tokens": 16,
-   "eval_ns": 97335000,
-   "prompt_tokens": 3476
+   "eval_ns": 90841000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "search_files",
@@ -263,10 +263,10 @@
    "tool_ok": false,
    "ok": false,
    "why": "no tool call: I can summarize your resume, but first, I need to find it. Do you know the file name or wh",
-   "seconds": 0.48,
+   "seconds": 0.465,
    "tokens": 46,
-   "eval_ns": 374826000,
-   "prompt_tokens": 3471
+   "eval_ns": 347885000,
+   "prompt_tokens": 3631
   },
   {
    "tool": "open_file",
@@ -274,10 +274,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.206,
+   "seconds": 0.215,
    "tokens": 15,
-   "eval_ns": 97815000,
-   "prompt_tokens": 3471
+   "eval_ns": 93857000,
+   "prompt_tokens": 3631
   },
   {
    "tool": "open_file",
@@ -285,10 +285,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.266,
+   "seconds": 0.242,
    "tokens": 25,
-   "eval_ns": 145909000,
-   "prompt_tokens": 3484
+   "eval_ns": 113676000,
+   "prompt_tokens": 3644
   },
   {
    "tool": "open_file",
@@ -296,10 +296,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.198,
+   "seconds": 0.191,
    "tokens": 15,
-   "eval_ns": 81185000,
-   "prompt_tokens": 3478
+   "eval_ns": 77211000,
+   "prompt_tokens": 3638
   },
   {
    "tool": "open_file",
@@ -307,10 +307,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.29,
+   "seconds": 0.268,
    "tokens": 30,
-   "eval_ns": 161317000,
-   "prompt_tokens": 3530
+   "eval_ns": 157829000,
+   "prompt_tokens": 3690
   },
   {
    "tool": "read_document",
@@ -318,10 +318,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.244,
+   "seconds": 0.234,
    "tokens": 25,
-   "eval_ns": 118147000,
-   "prompt_tokens": 3486
+   "eval_ns": 115240000,
+   "prompt_tokens": 3646
   },
   {
    "tool": "read_document",
@@ -329,10 +329,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.254,
+   "seconds": 0.241,
    "tokens": 25,
-   "eval_ns": 131911000,
-   "prompt_tokens": 3482
+   "eval_ns": 114469000,
+   "prompt_tokens": 3642
   },
   {
    "tool": "read_document",
@@ -340,10 +340,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.227,
+   "seconds": 0.196,
    "tokens": 25,
-   "eval_ns": 114688000,
-   "prompt_tokens": 3481
+   "eval_ns": 114087000,
+   "prompt_tokens": 3641
   },
   {
    "tool": "read_document",
@@ -351,10 +351,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.34,
+   "seconds": 0.288,
    "tokens": 30,
-   "eval_ns": 179870000,
-   "prompt_tokens": 3534
+   "eval_ns": 154102000,
+   "prompt_tokens": 3694
   },
   {
    "tool": "organize_folder",
@@ -362,10 +362,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.214,
+   "seconds": 0.23,
    "tokens": 16,
-   "eval_ns": 95395000,
-   "prompt_tokens": 3476
+   "eval_ns": 78914000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "organize_folder",
@@ -373,10 +373,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.268,
+   "seconds": 0.191,
    "tokens": 16,
-   "eval_ns": 80945000,
-   "prompt_tokens": 3474
+   "eval_ns": 79897000,
+   "prompt_tokens": 3634
   },
   {
    "tool": "organize_folder",
@@ -384,10 +384,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.227,
+   "seconds": 0.198,
    "tokens": 16,
-   "eval_ns": 83424000,
-   "prompt_tokens": 3478
+   "eval_ns": 79680000,
+   "prompt_tokens": 3638
   },
   {
    "tool": "organize_folder",
@@ -395,10 +395,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.358,
+   "seconds": 0.236,
    "tokens": 16,
-   "eval_ns": 95711000,
-   "prompt_tokens": 3472
+   "eval_ns": 89635000,
+   "prompt_tokens": 3632
   },
   {
    "tool": "move_file",
@@ -406,10 +406,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.41,
+   "seconds": 0.266,
    "tokens": 37,
-   "eval_ns": 207108000,
-   "prompt_tokens": 3487
+   "eval_ns": 169295000,
+   "prompt_tokens": 3647
   },
   {
    "tool": "move_file",
@@ -417,10 +417,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.52,
+   "seconds": 0.328,
    "tokens": 41,
-   "eval_ns": 271853000,
-   "prompt_tokens": 3483
+   "eval_ns": 200474000,
+   "prompt_tokens": 3643
   },
   {
    "tool": "move_file",
@@ -428,10 +428,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.448,
+   "seconds": 0.297,
    "tokens": 38,
-   "eval_ns": 209353000,
-   "prompt_tokens": 3488
+   "eval_ns": 182387000,
+   "prompt_tokens": 3648
   },
   {
    "tool": "move_file",
@@ -439,10 +439,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.452,
+   "seconds": 0.307,
    "tokens": 36,
-   "eval_ns": 216155000,
-   "prompt_tokens": 3533
+   "eval_ns": 188116000,
+   "prompt_tokens": 3693
   },
   {
    "tool": "set_reminder",
@@ -450,10 +450,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.462,
+   "seconds": 0.255,
    "tokens": 32,
-   "eval_ns": 175665000,
-   "prompt_tokens": 3479
+   "eval_ns": 148105000,
+   "prompt_tokens": 3639
   },
   {
    "tool": "set_reminder",
@@ -461,10 +461,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.371,
+   "seconds": 0.274,
    "tokens": 34,
-   "eval_ns": 198448000,
-   "prompt_tokens": 3479
+   "eval_ns": 166579000,
+   "prompt_tokens": 3639
   },
   {
    "tool": "set_reminder",
@@ -472,10 +472,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.403,
+   "seconds": 0.307,
    "tokens": 36,
-   "eval_ns": 222267000,
-   "prompt_tokens": 3485
+   "eval_ns": 183889000,
+   "prompt_tokens": 3645
   },
   {
    "tool": "set_reminder",
@@ -483,10 +483,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.289,
+   "seconds": 0.255,
    "tokens": 31,
-   "eval_ns": 169934000,
-   "prompt_tokens": 3479
+   "eval_ns": 149387000,
+   "prompt_tokens": 3639
   },
   {
    "tool": "list_reminders",
@@ -494,10 +494,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.189,
+   "seconds": 0.184,
    "tokens": 10,
-   "eval_ns": 65827000,
-   "prompt_tokens": 3475
+   "eval_ns": 60028000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "list_reminders",
@@ -505,10 +505,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.166,
+   "seconds": 0.182,
    "tokens": 10,
-   "eval_ns": 64777000,
-   "prompt_tokens": 3477
+   "eval_ns": 60978000,
+   "prompt_tokens": 3637
   },
   {
    "tool": "list_reminders",
@@ -516,10 +516,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.348,
+   "seconds": 0.196,
    "tokens": 10,
-   "eval_ns": 73189000,
-   "prompt_tokens": 3471
+   "eval_ns": 61166000,
+   "prompt_tokens": 3631
   },
   {
    "tool": "list_reminders",
@@ -527,10 +527,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.185,
+   "seconds": 0.184,
    "tokens": 10,
-   "eval_ns": 70767000,
-   "prompt_tokens": 3476
+   "eval_ns": 60564000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "remember",
@@ -538,21 +538,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.369,
+   "seconds": 0.263,
    "tokens": 30,
-   "eval_ns": 211962000,
-   "prompt_tokens": 3480
+   "eval_ns": 165648000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "remember",
    "prompt": "Just so you know, I'm vegetarian",
-   "tool_ok": false,
-   "ok": false,
-   "why": "no tool call: Understood. I have noted that you are vegetarian.",
-   "seconds": 0.25,
-   "tokens": 12,
-   "eval_ns": 92659000,
-   "prompt_tokens": 3476
+   "tool_ok": true,
+   "ok": true,
+   "why": "",
+   "seconds": 0.234,
+   "tokens": 23,
+   "eval_ns": 112444000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "remember",
@@ -560,21 +560,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.313,
-   "tokens": 31,
-   "eval_ns": 196183000,
-   "prompt_tokens": 3481
+   "seconds": 0.248,
+   "tokens": 30,
+   "eval_ns": 149366000,
+   "prompt_tokens": 3641
   },
   {
    "tool": "remember",
    "prompt": "Note for the future: I prefer answers in bullet points",
-   "tool_ok": false,
-   "ok": false,
-   "why": "no tool call: Understood. I will endeavor to provide my answers in bullet points for future reference.",
-   "seconds": 0.292,
-   "tokens": 18,
-   "eval_ns": 156103000,
-   "prompt_tokens": 3478
+   "tool_ok": true,
+   "ok": true,
+   "why": "",
+   "seconds": 0.223,
+   "tokens": 26,
+   "eval_ns": 131431000,
+   "prompt_tokens": 3638
   },
   {
    "tool": "forget",
@@ -582,10 +582,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.263,
+   "seconds": 0.196,
    "tokens": 13,
-   "eval_ns": 82120000,
-   "prompt_tokens": 3475
+   "eval_ns": 61687000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "forget",
@@ -593,10 +593,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.251,
+   "seconds": 0.183,
    "tokens": 13,
-   "eval_ns": 74202000,
-   "prompt_tokens": 3474
+   "eval_ns": 70366000,
+   "prompt_tokens": 3634
   },
   {
    "tool": "forget",
@@ -604,10 +604,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.277,
+   "seconds": 0.217,
    "tokens": 17,
-   "eval_ns": 115882000,
-   "prompt_tokens": 3475
+   "eval_ns": 96434000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "forget",
@@ -615,10 +615,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.299,
+   "seconds": 0.21,
    "tokens": 15,
-   "eval_ns": 98018000,
-   "prompt_tokens": 3475
+   "eval_ns": 79426000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "recall_conversations",
@@ -626,10 +626,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.328,
+   "seconds": 0.207,
    "tokens": 17,
-   "eval_ns": 106820000,
-   "prompt_tokens": 3479
+   "eval_ns": 79916000,
+   "prompt_tokens": 3639
   },
   {
    "tool": "recall_conversations",
@@ -637,10 +637,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.266,
+   "seconds": 0.219,
    "tokens": 17,
-   "eval_ns": 113441000,
-   "prompt_tokens": 3480
+   "eval_ns": 96501000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "recall_conversations",
@@ -648,10 +648,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.199,
+   "seconds": 0.179,
    "tokens": 16,
-   "eval_ns": 82768000,
-   "prompt_tokens": 3475
+   "eval_ns": 79624000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "recall_conversations",
@@ -659,10 +659,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.213,
+   "seconds": 0.212,
    "tokens": 18,
-   "eval_ns": 105691000,
-   "prompt_tokens": 3480
+   "eval_ns": 95356000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "check_email",
@@ -670,10 +670,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.213,
+   "seconds": 0.206,
    "tokens": 17,
-   "eval_ns": 102070000,
-   "prompt_tokens": 3474
+   "eval_ns": 94959000,
+   "prompt_tokens": 3634
   },
   {
    "tool": "check_email",
@@ -681,10 +681,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.261,
+   "seconds": 0.258,
    "tokens": 24,
-   "eval_ns": 147508000,
-   "prompt_tokens": 3474
+   "eval_ns": 146314000,
+   "prompt_tokens": 3634
   },
   {
    "tool": "check_email",
@@ -692,10 +692,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.212,
+   "seconds": 0.231,
    "tokens": 15,
-   "eval_ns": 98956000,
-   "prompt_tokens": 3473
+   "eval_ns": 93954000,
+   "prompt_tokens": 3633
   },
   {
    "tool": "check_email",
@@ -703,21 +703,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.225,
+   "seconds": 0.211,
    "tokens": 19,
-   "eval_ns": 115470000,
-   "prompt_tokens": 3477
+   "eval_ns": 112127000,
+   "prompt_tokens": 3637
   },
   {
    "tool": "read_email",
    "prompt": "Read me the whole email about my refund",
    "tool_ok": false,
    "ok": false,
-   "why": "no tool call: I see a few emails. The one with the subject \"Your refund has been issued\" from Amazon has",
-   "seconds": 0.41,
-   "tokens": 41,
-   "eval_ns": 270393000,
-   "prompt_tokens": 3695
+   "why": "no tool call: I see a few emails. The one with \"Your refund has been issued\" from Amazon has the ID `410",
+   "seconds": 0.438,
+   "tokens": 39,
+   "eval_ns": 288764000,
+   "prompt_tokens": 3855
   },
   {
    "tool": "read_email",
@@ -725,21 +725,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.243,
+   "seconds": 0.24,
    "tokens": 18,
-   "eval_ns": 105114000,
-   "prompt_tokens": 3699
+   "eval_ns": 102671000,
+   "prompt_tokens": 3859
   },
   {
    "tool": "read_email",
    "prompt": "Give me all the details from the HR interview email",
-   "tool_ok": true,
-   "ok": true,
-   "why": "",
-   "seconds": 0.232,
-   "tokens": 18,
-   "eval_ns": 104828000,
-   "prompt_tokens": 3697
+   "tool_ok": false,
+   "ok": false,
+   "why": "no tool call: I see an email from the HR Team with the subject \"Interview details\" [id 4090]. Would you ",
+   "seconds": 0.362,
+   "tokens": 37,
+   "eval_ns": 220020000,
+   "prompt_tokens": 3857
   },
   {
    "tool": "read_email",
@@ -747,10 +747,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.247,
+   "seconds": 0.228,
    "tokens": 18,
-   "eval_ns": 105829000,
-   "prompt_tokens": 3699
+   "eval_ns": 103556000,
+   "prompt_tokens": 3859
   },
   {
    "tool": "browser_open",
@@ -758,10 +758,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.227,
+   "seconds": 0.217,
    "tokens": 21,
-   "eval_ns": 114748000,
-   "prompt_tokens": 3478
+   "eval_ns": 113889000,
+   "prompt_tokens": 3638
   },
   {
    "tool": "browser_open",
@@ -769,10 +769,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.242,
+   "seconds": 0.237,
    "tokens": 23,
-   "eval_ns": 115837000,
-   "prompt_tokens": 3485
+   "eval_ns": 114032000,
+   "prompt_tokens": 3645
   },
   {
    "tool": "browser_open",
@@ -780,10 +780,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.208,
+   "seconds": 0.226,
    "tokens": 19,
-   "eval_ns": 99386000,
-   "prompt_tokens": 3479
+   "eval_ns": 95403000,
+   "prompt_tokens": 3639
   },
   {
    "tool": "browser_open",
@@ -791,10 +791,10 @@
    "tool_ok": false,
    "ok": false,
    "why": "no tool call: I cannot directly download a file from a website. I can open the website for you, but you ",
-   "seconds": 0.456,
+   "seconds": 0.391,
    "tokens": 47,
-   "eval_ns": 358199000,
-   "prompt_tokens": 3476
+   "eval_ns": 281175000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "browser_click",
@@ -802,32 +802,32 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.3,
+   "seconds": 0.239,
    "tokens": 15,
-   "eval_ns": 114489000,
-   "prompt_tokens": 3609
+   "eval_ns": 85560000,
+   "prompt_tokens": 3769
   },
   {
    "tool": "browser_click",
    "prompt": "On store.example, download the catalogue",
-   "tool_ok": true,
-   "ok": true,
-   "why": "",
-   "seconds": 0.361,
-   "tokens": 15,
-   "eval_ns": 107919000,
-   "prompt_tokens": 3607
+   "tool_ok": false,
+   "ok": false,
+   "why": "no tool call: I see a link to \"Download catalogue\" at number [7]. Would you like me to click it?",
+   "seconds": 0.316,
+   "tokens": 23,
+   "eval_ns": 182786000,
+   "prompt_tokens": 3767
   },
   {
    "tool": "browser_click",
    "prompt": "On store.example, tick the box agreeing to emails",
-   "tool_ok": true,
-   "ok": true,
-   "why": "",
-   "seconds": 0.295,
-   "tokens": 15,
-   "eval_ns": 100562000,
-   "prompt_tokens": 3610
+   "tool_ok": false,
+   "ok": false,
+   "why": "no tool call: I see the checkbox you mentioned. It is item number [8]. Would you like me to click it?",
+   "seconds": 0.343,
+   "tokens": 23,
+   "eval_ns": 198633000,
+   "prompt_tokens": 3770
   },
   {
    "tool": "browser_click",
@@ -835,10 +835,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.349,
+   "seconds": 0.242,
    "tokens": 15,
-   "eval_ns": 106442000,
-   "prompt_tokens": 3610
+   "eval_ns": 86123000,
+   "prompt_tokens": 3770
   },
   {
    "tool": "browser_type",
@@ -846,10 +846,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.407,
+   "seconds": 0.303,
    "tokens": 30,
-   "eval_ns": 214145000,
-   "prompt_tokens": 3608
+   "eval_ns": 168956000,
+   "prompt_tokens": 3768
   },
   {
    "tool": "browser_type",
@@ -857,10 +857,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.43,
+   "seconds": 0.35,
    "tokens": 30,
-   "eval_ns": 211770000,
-   "prompt_tokens": 3608
+   "eval_ns": 194240000,
+   "prompt_tokens": 3768
   },
   {
    "tool": "browser_type",
@@ -868,10 +868,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.52,
+   "seconds": 0.342,
    "tokens": 33,
-   "eval_ns": 234499000,
-   "prompt_tokens": 3613
+   "eval_ns": 186222000,
+   "prompt_tokens": 3773
   },
   {
    "tool": "browser_type",
@@ -879,10 +879,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.547,
+   "seconds": 0.325,
    "tokens": 33,
-   "eval_ns": 231709000,
-   "prompt_tokens": 3619
+   "eval_ns": 186670000,
+   "prompt_tokens": 3779
   },
   {
    "tool": "watch_website",
@@ -890,10 +890,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.505,
+   "seconds": 0.354,
    "tokens": 38,
-   "eval_ns": 265444000,
-   "prompt_tokens": 3482
+   "eval_ns": 223541000,
+   "prompt_tokens": 3642
   },
   {
    "tool": "watch_website",
@@ -901,10 +901,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.49,
+   "seconds": 0.335,
    "tokens": 37,
-   "eval_ns": 275391000,
-   "prompt_tokens": 3485
+   "eval_ns": 213329000,
+   "prompt_tokens": 3645
   },
   {
    "tool": "watch_website",
@@ -912,10 +912,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.374,
+   "seconds": 0.297,
    "tokens": 37,
-   "eval_ns": 214437000,
-   "prompt_tokens": 3480
+   "eval_ns": 182733000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "watch_website",
@@ -923,10 +923,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.345,
+   "seconds": 0.336,
    "tokens": 39,
-   "eval_ns": 218425000,
-   "prompt_tokens": 3480
+   "eval_ns": 217709000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "list_watches",
@@ -934,10 +934,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.161,
+   "seconds": 0.18,
    "tokens": 9,
-   "eval_ns": 44390000,
-   "prompt_tokens": 3476
+   "eval_ns": 44399000,
+   "prompt_tokens": 3636
   },
   {
    "tool": "list_watches",
@@ -945,10 +945,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.195,
+   "seconds": 0.166,
    "tokens": 9,
-   "eval_ns": 49953000,
-   "prompt_tokens": 3474
+   "eval_ns": 44150000,
+   "prompt_tokens": 3634
   },
   {
    "tool": "list_watches",
@@ -956,10 +956,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.155,
+   "seconds": 0.148,
    "tokens": 9,
-   "eval_ns": 50533000,
-   "prompt_tokens": 3477
+   "eval_ns": 43907000,
+   "prompt_tokens": 3637
   },
   {
    "tool": "list_watches",
@@ -967,10 +967,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.16,
+   "seconds": 0.204,
    "tokens": 9,
-   "eval_ns": 67444000,
-   "prompt_tokens": 3473
+   "eval_ns": 60386000,
+   "prompt_tokens": 3633
   },
   {
    "tool": "stop_watching",
@@ -978,21 +978,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.219,
+   "seconds": 0.183,
    "tokens": 15,
-   "eval_ns": 102190000,
-   "prompt_tokens": 3576
+   "eval_ns": 81899000,
+   "prompt_tokens": 3736
   },
   {
    "tool": "stop_watching",
    "prompt": "I got my results, no need to check that page any more",
-   "tool_ok": true,
-   "ok": true,
-   "why": "",
-   "seconds": 0.206,
-   "tokens": 15,
-   "eval_ns": 87630000,
-   "prompt_tokens": 3583
+   "tool_ok": false,
+   "ok": false,
+   "why": "no tool call: I see you are watching two pages. Which one would you like me to stop watching? The IDs ar",
+   "seconds": 0.325,
+   "tokens": 28,
+   "eval_ns": 194616000,
+   "prompt_tokens": 3743
   },
   {
    "tool": "stop_watching",
@@ -1000,10 +1000,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.23,
+   "seconds": 0.213,
    "tokens": 15,
-   "eval_ns": 103448000,
-   "prompt_tokens": 3575
+   "eval_ns": 82414000,
+   "prompt_tokens": 3735
   },
   {
    "tool": "stop_watching",
@@ -1011,10 +1011,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.233,
+   "seconds": 0.223,
    "tokens": 15,
-   "eval_ns": 98160000,
-   "prompt_tokens": 3579
+   "eval_ns": 84458000,
+   "prompt_tokens": 3739
   },
   {
    "tool": "check_calendar",
@@ -1022,10 +1022,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.251,
+   "seconds": 0.255,
    "tokens": 30,
-   "eval_ns": 152867000,
-   "prompt_tokens": 3475
+   "eval_ns": 146520000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "check_calendar",
@@ -1033,10 +1033,10 @@
    "tool_ok": true,
    "ok": false,
    "why": "wrong arguments: {\"days\": \"2\", \"start\": \"2026-12-31\"}",
-   "seconds": 0.244,
+   "seconds": 0.241,
    "tokens": 30,
-   "eval_ns": 149897000,
-   "prompt_tokens": 3472
+   "eval_ns": 148840000,
+   "prompt_tokens": 3632
   },
   {
    "tool": "check_calendar",
@@ -1044,10 +1044,10 @@
    "tool_ok": true,
    "ok": false,
    "why": "wrong arguments: {\"days\": \"7\", \"start\": \"2026-12-30\"}",
-   "seconds": 0.25,
+   "seconds": 0.234,
    "tokens": 30,
-   "eval_ns": 153365000,
-   "prompt_tokens": 3475
+   "eval_ns": 148782000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "check_calendar",
@@ -1055,10 +1055,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.299,
+   "seconds": 0.28,
    "tokens": 30,
-   "eval_ns": 172963000,
-   "prompt_tokens": 3480
+   "eval_ns": 148458000,
+   "prompt_tokens": 3640
   },
   {
    "tool": "check_github",
@@ -1066,10 +1066,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.193,
+   "seconds": 0.231,
    "tokens": 15,
-   "eval_ns": 89313000,
-   "prompt_tokens": 3475
+   "eval_ns": 79010000,
+   "prompt_tokens": 3635
   },
   {
    "tool": "check_github",
@@ -1077,10 +1077,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.203,
+   "seconds": 0.217,
    "tokens": 16,
-   "eval_ns": 85649000,
-   "prompt_tokens": 3477
+   "eval_ns": 80052000,
+   "prompt_tokens": 3637
   },
   {
    "tool": "check_github",
@@ -1088,10 +1088,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.19,
+   "seconds": 0.194,
    "tokens": 15,
-   "eval_ns": 84238000,
-   "prompt_tokens": 3478
+   "eval_ns": 78710000,
+   "prompt_tokens": 3638
   },
   {
    "tool": "check_github",
@@ -1099,10 +1099,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.186,
+   "seconds": 0.223,
    "tokens": 15,
-   "eval_ns": 84096000,
-   "prompt_tokens": 3478
+   "eval_ns": 79426000,
+   "prompt_tokens": 3638
   },
   {
    "tool": "run_command",
@@ -1110,10 +1110,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.395,
+   "seconds": 0.367,
    "tokens": 28,
-   "eval_ns": 277861000,
-   "prompt_tokens": 3478
+   "eval_ns": 260837000,
+   "prompt_tokens": 3638
   },
   {
    "tool": "run_command",
@@ -1121,10 +1121,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.223,
+   "seconds": 0.236,
    "tokens": 16,
-   "eval_ns": 99133000,
-   "prompt_tokens": 3477
+   "eval_ns": 105749000,
+   "prompt_tokens": 3637
   },
   {
    "tool": "run_command",
@@ -1132,10 +1132,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.562,
+   "seconds": 0.494,
    "tokens": 44,
-   "eval_ns": 428598000,
-   "prompt_tokens": 3477
+   "eval_ns": 361971000,
+   "prompt_tokens": 3637
   },
   {
    "tool": "run_command",
@@ -1143,21 +1143,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.183,
+   "seconds": 0.167,
    "tokens": 17,
-   "eval_ns": 81933000,
-   "prompt_tokens": 3473
+   "eval_ns": 79683000,
+   "prompt_tokens": 3633
   },
   {
    "tool": null,
    "prompt": "What is the capital of France?",
-   "tool_ok": false,
-   "ok": false,
-   "why": "called web_search",
-   "seconds": 0.227,
-   "tokens": 17,
-   "eval_ns": 104590000,
-   "prompt_tokens": 3474
+   "tool_ok": true,
+   "ok": true,
+   "why": "",
+   "seconds": 0.159,
+   "tokens": 8,
+   "eval_ns": 44213000,
+   "prompt_tokens": 3634
   },
   {
    "tool": null,
@@ -1165,10 +1165,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.223,
+   "seconds": 0.222,
    "tokens": 15,
-   "eval_ns": 118810000,
-   "prompt_tokens": 3475
+   "eval_ns": 110756000,
+   "prompt_tokens": 3635
   },
   {
    "tool": null,
@@ -1176,10 +1176,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.424,
-   "tokens": 43,
-   "eval_ns": 298888000,
-   "prompt_tokens": 3472
+   "seconds": 0.442,
+   "tokens": 44,
+   "eval_ns": 329598000,
+   "prompt_tokens": 3632
   },
   {
    "tool": null,
@@ -1187,10 +1187,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.359,
-   "tokens": 21,
-   "eval_ns": 238539000,
-   "prompt_tokens": 3473
+   "seconds": 0.361,
+   "tokens": 22,
+   "eval_ns": 241868000,
+   "prompt_tokens": 3633
   },
   {
    "tool": null,
@@ -1198,10 +1198,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.181,
+   "seconds": 0.193,
    "tokens": 5,
-   "eval_ns": 64209000,
-   "prompt_tokens": 3477
+   "eval_ns": 58640000,
+   "prompt_tokens": 3637
   },
   {
    "tool": null,
@@ -1209,10 +1209,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.265,
+   "seconds": 0.261,
    "tokens": 22,
-   "eval_ns": 155466000,
-   "prompt_tokens": 3474
+   "eval_ns": 145102000,
+   "prompt_tokens": 3634
   },
   {
    "tool": null,
@@ -1220,10 +1220,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.181,
-   "tokens": 11,
-   "eval_ns": 81794000,
-   "prompt_tokens": 3474
+   "seconds": 0.121,
+   "tokens": 3,
+   "eval_ns": 24479000,
+   "prompt_tokens": 3634
   },
   {
    "tool": null,
@@ -1231,21 +1231,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.227,
-   "tokens": 18,
-   "eval_ns": 102718000,
-   "prompt_tokens": 3475
+   "seconds": 0.157,
+   "tokens": 5,
+   "eval_ns": 43334000,
+   "prompt_tokens": 3635
   },
   {
    "tool": null,
    "prompt": "Give me three tips for a job interview",
-   "tool_ok": false,
-   "ok": false,
-   "why": "called web_search",
-   "seconds": 0.244,
-   "tokens": 20,
-   "eval_ns": 115551000,
-   "prompt_tokens": 3475
+   "tool_ok": true,
+   "ok": true,
+   "why": "",
+   "seconds": 1.705,
+   "tokens": 213,
+   "eval_ns": 1558609000,
+   "prompt_tokens": 3635
   },
   {
    "tool": null,
@@ -1253,21 +1253,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.177,
-   "tokens": 8,
-   "eval_ns": 47531000,
-   "prompt_tokens": 3476
+   "seconds": 0.227,
+   "tokens": 17,
+   "eval_ns": 112263000,
+   "prompt_tokens": 3636
   },
   {
    "tool": null,
    "prompt": "What's the difference between a list and a tuple in Python?",
-   "tool_ok": false,
-   "ok": false,
-   "why": "called web_search",
-   "seconds": 0.26,
-   "tokens": 21,
-   "eval_ns": 138799000,
-   "prompt_tokens": 3481
+   "tool_ok": true,
+   "ok": true,
+   "why": "",
+   "seconds": 2.311,
+   "tokens": 339,
+   "eval_ns": 2180434000,
+   "prompt_tokens": 3641
   },
   {
    "tool": null,
@@ -1275,10 +1275,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.329,
-   "tokens": 28,
-   "eval_ns": 224832000,
-   "prompt_tokens": 3471
+   "seconds": 0.25,
+   "tokens": 16,
+   "eval_ns": 128811000,
+   "prompt_tokens": 3631
   },
   {
    "tool": null,
@@ -1286,10 +1286,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.549,
-   "tokens": 172,
-   "eval_ns": 1449885000,
-   "prompt_tokens": 3472
+   "seconds": 1.129,
+   "tokens": 152,
+   "eval_ns": 1051772999,
+   "prompt_tokens": 3632
   },
   {
    "tool": null,
@@ -1297,21 +1297,21 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.942,
-   "tokens": 115,
-   "eval_ns": 837338000,
-   "prompt_tokens": 3474
+   "seconds": 0.971,
+   "tokens": 126,
+   "eval_ns": 898154000,
+   "prompt_tokens": 3634
   },
   {
    "tool": null,
    "prompt": "Who wrote Romeo and Juliet?",
-   "tool_ok": false,
-   "ok": false,
-   "why": "called web_search",
-   "seconds": 0.21,
-   "tokens": 19,
-   "eval_ns": 102918000,
-   "prompt_tokens": 3473
+   "tool_ok": true,
+   "ok": true,
+   "why": "",
+   "seconds": 0.216,
+   "tokens": 14,
+   "eval_ns": 109589000,
+   "prompt_tokens": 3633
   },
   {
    "tool": null,
@@ -1319,10 +1319,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 0.294,
+   "seconds": 0.209,
    "tokens": 18,
-   "eval_ns": 152883000,
-   "prompt_tokens": 3473
+   "eval_ns": 136509000,
+   "prompt_tokens": 3633
   }
  ]
 }

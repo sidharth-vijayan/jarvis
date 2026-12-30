@@ -204,9 +204,9 @@ CASES = [
 ]
 
 
-def ask(model, think, messages):
+def ask(model, think, messages, options=None):
     body = {"model": model, "messages": messages, "tools": tools.schemas(), "stream": False, "think": think,
-            "keep_alive": "30m", "options": {"temperature": 0, "seed": 1, "num_ctx": llm.NUM_CTX}}
+            "keep_alive": "30m", "options": {"num_ctx": llm.NUM_CTX, **(options or {"temperature": 0, "seed": 1})}}
     req = urllib.request.Request(llm.OLLAMA_URL + "/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=600) as r:
         return json.load(r)

@@ -84,8 +84,9 @@ async def run(name: str, args) -> Result:
 
 # ---- Web ----------------------------------------------------------------------------------------
 
-@tool("Search the internet and read the top pages. Use for facts you are unsure of, prices, how-tos and "
-      "research. Not for news headlines: use news_search for those. Returns the text of the pages that could be opened.",
+@tool("Search the internet and read the top pages. Use for things that change or are recent "
+      "(prices, scores, weather, releases) and for research. Not for general knowledge you already know. Not for "
+      "news headlines: use news_search for those. Returns the text of the pages that could be opened.",
       label=lambda a: f'Searching the web for "{a.get("query", "")}"',
       query="What to search for, as you would type it into a search engine")
 async def web_search(query: str) -> Result:

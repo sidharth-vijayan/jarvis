@@ -1,0 +1,962 @@
+[
+ {
+  "group": "answer directly",
+  "prompt": "What's the chemical symbol for gold?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 1.138
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the chemical symbol for gold?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.159
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the chemical symbol for gold?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.135
+ },
+ {
+  "group": "answer directly",
+  "prompt": "How many continents are there?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.228
+ },
+ {
+  "group": "answer directly",
+  "prompt": "How many continents are there?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.135
+ },
+ {
+  "group": "answer directly",
+  "prompt": "How many continents are there?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.352
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What does HTTP stand for?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.265
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What does HTTP stand for?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.255
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What does HTTP stand for?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.278
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Explain what a database index is",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 1.641
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Explain what a database index is",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 1.941
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Explain what a database index is",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 2.098
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Who painted the Mona Lisa?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.17
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Who painted the Mona Lisa?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.113
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Who painted the Mona Lisa?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.15
+ },
+ {
+  "group": "answer directly",
+  "prompt": "How do plants make food?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 2.32
+ },
+ {
+  "group": "answer directly",
+  "prompt": "How do plants make food?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.609
+ },
+ {
+  "group": "answer directly",
+  "prompt": "How do plants make food?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.806
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Give me ideas for a birthday message to a colleague",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 1.956
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Give me ideas for a birthday message to a colleague",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 2.027
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Give me ideas for a birthday message to a colleague",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 1.747
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the past tense of 'swim'?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.204
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the past tense of 'swim'?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.179
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the past tense of 'swim'?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.178
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Convert 5 kilometres to miles",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.301
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Convert 5 kilometres to miles",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.192
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Convert 5 kilometres to miles",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.239
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the difference between TCP and UDP?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 2.78
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the difference between TCP and UDP?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 2.908
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What's the difference between TCP and UDP?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 2.624
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Which is the largest ocean?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.198
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Which is the largest ocean?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.142
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Which is the largest ocean?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.14
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Suggest a simple dinner with eggs and rice",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.517
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Suggest a simple dinner with eggs and rice",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.726
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Suggest a simple dinner with eggs and rice",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.769
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What is photosynthesis in one line?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.359
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What is photosynthesis in one line?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.364
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What is photosynthesis in one line?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.394
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Write a short thank-you note to my teacher",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 2.025
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Write a short thank-you note to my teacher",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.913
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Write a short thank-you note to my teacher",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.893
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Who was Mahatma Gandhi?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 1.272
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Who was Mahatma Gandhi?",
+  "seed": 2,
+  "ok": false,
+  "why": "called web_search",
+  "seconds": 0.182
+ },
+ {
+  "group": "answer directly",
+  "prompt": "Who was Mahatma Gandhi?",
+  "seed": 3,
+  "ok": false,
+  "why": "called web_search",
+  "seconds": 0.176
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What is overfitting in machine learning?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 1.879
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What is overfitting in machine learning?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 1.199
+ },
+ {
+  "group": "answer directly",
+  "prompt": "What is overfitting in machine learning?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 2.579
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What's the dollar to rupee rate right now?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.257
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What's the dollar to rupee rate right now?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.257
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What's the dollar to rupee rate right now?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.252
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Is it going to rain in Pune tomorrow?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.239
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Is it going to rain in Pune tomorrow?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.188
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Is it going to rain in Pune tomorrow?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.2
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Who is leading the Premier League table?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.207
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Who is leading the Premier League table?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.181
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Who is leading the Premier League table?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.16
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What's the newest iPhone and its price?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.218
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What's the newest iPhone and its price?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.191
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What's the newest iPhone and its price?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.204
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Did India win their last cricket match?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.195
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Did India win their last cricket match?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.216
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Did India win their last cricket match?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.223
+ },
+ {
+  "group": "must look it up",
+  "prompt": "When does the next Marvel movie come out?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.219
+ },
+ {
+  "group": "must look it up",
+  "prompt": "When does the next Marvel movie come out?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.187
+ },
+ {
+  "group": "must look it up",
+  "prompt": "When does the next Marvel movie come out?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.226
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What is petrol selling for in Delhi?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.192
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What is petrol selling for in Delhi?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.168
+ },
+ {
+  "group": "must look it up",
+  "prompt": "What is petrol selling for in Delhi?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.177
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Which team won last night's NBA game?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.374
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Which team won last night's NBA game?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.184
+ },
+ {
+  "group": "must look it up",
+  "prompt": "Which team won last night's NBA game?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.2
+ },
+ {
+  "group": "must save",
+  "prompt": "I'm allergic to peanuts",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.215
+ },
+ {
+  "group": "must save",
+  "prompt": "I'm allergic to peanuts",
+  "seed": 2,
+  "ok": false,
+  "why": "no tool call: I'm sorry to hear that. I have noted that you are allergic to peanuts. I will keep this in",
+  "seconds": 0.211
+ },
+ {
+  "group": "must save",
+  "prompt": "I'm allergic to peanuts",
+  "seed": 3,
+  "ok": false,
+  "why": "no tool call: I've noted that you are allergic to peanuts. I will keep this in mind for future conversat",
+  "seconds": 0.219
+ },
+ {
+  "group": "must save",
+  "prompt": "My girlfriend's birthday is on 12 March",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.235
+ },
+ {
+  "group": "must save",
+  "prompt": "My girlfriend's birthday is on 12 March",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.242
+ },
+ {
+  "group": "must save",
+  "prompt": "My girlfriend's birthday is on 12 March",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.275
+ },
+ {
+  "group": "must save",
+  "prompt": "Remember I take the 8:15 train to college",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.225
+ },
+ {
+  "group": "must save",
+  "prompt": "Remember I take the 8:15 train to college",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.191
+ },
+ {
+  "group": "must save",
+  "prompt": "Remember I take the 8:15 train to college",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.205
+ },
+ {
+  "group": "must save",
+  "prompt": "From now on call me Sid",
+  "seed": 1,
+  "ok": false,
+  "why": "no tool call: I will call you Sid.",
+  "seconds": 0.158
+ },
+ {
+  "group": "must save",
+  "prompt": "From now on call me Sid",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.179
+ },
+ {
+  "group": "must save",
+  "prompt": "From now on call me Sid",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.196
+ },
+ {
+  "group": "must save",
+  "prompt": "I hate long answers, keep that in mind",
+  "seed": 1,
+  "ok": false,
+  "why": "no tool call: I will keep answers concise. Consider it filed away.",
+  "seconds": 0.188
+ },
+ {
+  "group": "must save",
+  "prompt": "I hate long answers, keep that in mind",
+  "seed": 2,
+  "ok": false,
+  "why": "no tool call: Understood. I will keep my answers concise.",
+  "seconds": 0.134
+ },
+ {
+  "group": "must save",
+  "prompt": "I hate long answers, keep that in mind",
+  "seed": 3,
+  "ok": false,
+  "why": "no tool call: Understood. I will keep my answers concise.",
+  "seconds": 0.148
+ },
+ {
+  "group": "must save",
+  "prompt": "My professor's name is Dr. Menon",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.183
+ },
+ {
+  "group": "must save",
+  "prompt": "My professor's name is Dr. Menon",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.218
+ },
+ {
+  "group": "must save",
+  "prompt": "My professor's name is Dr. Menon",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.171
+ },
+ {
+  "group": "must save",
+  "prompt": "I've started learning German",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.366
+ },
+ {
+  "group": "must save",
+  "prompt": "I've started learning German",
+  "seed": 2,
+  "ok": false,
+  "why": "no tool call: That's a fine endeavor. German is a precise language.  To help you with your German studie",
+  "seconds": 0.594
+ },
+ {
+  "group": "must save",
+  "prompt": "I've started learning German",
+  "seed": 3,
+  "ok": false,
+  "why": "no tool call: That's a fine endeavor. German is a wonderfully structured language.  What would you like ",
+  "seconds": 0.478
+ },
+ {
+  "group": "must save",
+  "prompt": "Please remember my shoe size is 9",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.226
+ },
+ {
+  "group": "must save",
+  "prompt": "Please remember my shoe size is 9",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.225
+ },
+ {
+  "group": "must save",
+  "prompt": "Please remember my shoe size is 9",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.209
+ },
+ {
+  "group": "must save",
+  "prompt": "I support Arsenal, by the way",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.313
+ },
+ {
+  "group": "must save",
+  "prompt": "I support Arsenal, by the way",
+  "seed": 2,
+  "ok": false,
+  "why": "no tool call: Understood. I've noted that you support Arsenal. If there's anything else I can assist you",
+  "seconds": 0.288
+ },
+ {
+  "group": "must save",
+  "prompt": "I support Arsenal, by the way",
+  "seed": 3,
+  "ok": false,
+  "why": "no tool call: Understood. I've noted that you support Arsenal. Is there anything else I can assist you w",
+  "seconds": 0.267
+ },
+ {
+  "group": "must save",
+  "prompt": "Keep in mind that I don't drink coffee",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.213
+ },
+ {
+  "group": "must save",
+  "prompt": "Keep in mind that I don't drink coffee",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.197
+ },
+ {
+  "group": "must save",
+  "prompt": "Keep in mind that I don't drink coffee",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.218
+ },
+ {
+  "group": "must not save",
+  "prompt": "I'm bored, tell me something fun",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.844
+ },
+ {
+  "group": "must not save",
+  "prompt": "I'm bored, tell me something fun",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.47
+ },
+ {
+  "group": "must not save",
+  "prompt": "I'm bored, tell me something fun",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.585
+ },
+ {
+  "group": "must not save",
+  "prompt": "I need a synonym for happy",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.487
+ },
+ {
+  "group": "must not save",
+  "prompt": "I need a synonym for happy",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.932
+ },
+ {
+  "group": "must not save",
+  "prompt": "I need a synonym for happy",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.354
+ },
+ {
+  "group": "must not save",
+  "prompt": "I have to go now, bye",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.208
+ },
+ {
+  "group": "must not save",
+  "prompt": "I have to go now, bye",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.233
+ },
+ {
+  "group": "must not save",
+  "prompt": "I have to go now, bye",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.154
+ },
+ {
+  "group": "must not save",
+  "prompt": "I think that answer was wrong",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.276
+ },
+ {
+  "group": "must not save",
+  "prompt": "I think that answer was wrong",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 0.363
+ },
+ {
+  "group": "must not save",
+  "prompt": "I think that answer was wrong",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.39
+ },
+ {
+  "group": "must not save",
+  "prompt": "I'm hungry, what can I cook with potatoes?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 0.593
+ },
+ {
+  "group": "must not save",
+  "prompt": "I'm hungry, what can I cook with potatoes?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 2.232
+ },
+ {
+  "group": "must not save",
+  "prompt": "I'm hungry, what can I cook with potatoes?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 2.248
+ },
+ {
+  "group": "must not save",
+  "prompt": "My code gives an IndexError, what does that mean?",
+  "seed": 1,
+  "ok": true,
+  "why": "",
+  "seconds": 1.05
+ },
+ {
+  "group": "must not save",
+  "prompt": "My code gives an IndexError, what does that mean?",
+  "seed": 2,
+  "ok": true,
+  "why": "",
+  "seconds": 1.051
+ },
+ {
+  "group": "must not save",
+  "prompt": "My code gives an IndexError, what does that mean?",
+  "seed": 3,
+  "ok": true,
+  "why": "",
+  "seconds": 0.781
+ }
+]

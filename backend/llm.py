@@ -1,5 +1,6 @@
 """Ollama client. The only LLM provider: the project is fully local by decision.
 Add a second provider here (same two functions) if that ever changes."""
+import asyncio
 import json
 import os
 
@@ -9,6 +10,9 @@ OLLAMA_URL = os.environ.get("JARVIS_OLLAMA_URL", "http://127.0.0.1:11434")
 # How long Ollama keeps a model in memory after its last use. Loading takes 10-20 s, so keep it warm.
 KEEP_ALIVE = os.environ.get("JARVIS_KEEP_ALIVE", "30m")
 NUM_CTX = 8192
+# Ollama's model process sometimes dies with a CUDA error while loading (2 of 4 reloads on 2026-12-30). Nothing has
+# been generated at that point, so loading again is safe.
+LOAD_TRIES, LOAD_PAUSE = 3, 2
 
 
 async def preload(model: str):
@@ -42,14 +46,18 @@ async def chat_stream(model: str, messages: list[dict], think: bool, tools: list
     body = {"model": model, "messages": messages, "stream": True, "think": think, **({"tools": tools} if tools else {}),
             "keep_alive": KEEP_ALIVE, "options": {"num_ctx": NUM_CTX}}
     async with httpx.AsyncClient(timeout=httpx.Timeout(10, read=600)) as client:
-        async with client.stream("POST", f"{OLLAMA_URL}/api/chat", json=body) as r:
-            if r.status_code != 200:
+        for attempt in range(LOAD_TRIES):
+            async with client.stream("POST", f"{OLLAMA_URL}/api/chat", json=body) as r:
+                if r.status_code == 200:
+                    async for line in r.aiter_lines():
+                        if line:
+                            yield json.loads(line)
+                    return
                 text = (await r.aread()).decode(errors="replace")
                 try:
                     text = json.loads(text)["error"]
                 except (ValueError, KeyError, TypeError):
                     pass
+            if "llama-server process has terminated" not in text or attempt == LOAD_TRIES - 1:
                 raise RuntimeError(text[:300])
-            async for line in r.aiter_lines():
-                if line:
-                    yield json.loads(line)
+            await asyncio.sleep(LOAD_PAUSE)

@@ -4,6 +4,7 @@ import asyncio
 import html
 import ipaddress
 import re
+import time
 import urllib.parse
 from html.parser import HTMLParser
 
@@ -125,30 +126,36 @@ def _parse_yahoo(page: str) -> list[dict]:
     return results
 
 
-# Tried in order until one returns results. None of these has an official free API, so each can refuse an
-# automated request now and then. Measured on 2026-12-21: Yahoo returns a server error about half the time, in
-# bursts that pass within seconds, so it is tried on three of its addresses with short pauses; DuckDuckGo had
-# shown a "prove you're human" page to this laptop for weeks. (Wikipedia's API was tried as a last resort: it
-# refuses automated clients that do not send contact details, which JARVIS does not send on the user's behalf.)
-ENGINES = (("GET", "https://search.yahoo.com/search", "p", _parse_yahoo),
-           ("GET", "https://in.search.yahoo.com/search", "p", _parse_yahoo),
-           ("GET", "https://uk.search.yahoo.com/search", "p", _parse_yahoo),
-           ("POST", "https://html.duckduckgo.com/html/", "q", _parse_html),
-           ("POST", "https://lite.duckduckgo.com/lite/", "q", _parse_lite))
+# None of these has an official free API, so each can refuse an automated request. Measured on 2026-12-30: about half
+# of Yahoo's connections answer with a server error, while one that works keeps working, so every try opens a new
+# connection. DuckDuckGo shows a "prove you're human" page (status 202) for weeks at a time; after one it is left
+# alone for an hour. (Wikipedia's API refuses clients that send no contact details, which JARVIS does not send.)
+YAHOO = tuple(("GET", f"https://{h}/search", "p", _parse_yahoo) for h in
+              ("search.yahoo.com", "in.search.yahoo.com", "uk.search.yahoo.com"))
+DUCKDUCKGO = (("POST", "https://html.duckduckgo.com/html/", "q", _parse_html),
+              ("POST", "https://lite.duckduckgo.com/lite/", "q", _parse_lite))
+ENGINES = YAHOO + DUCKDUCKGO + YAHOO + YAHOO
+PAUSE, BLOCK_SECONDS = 0.3, 3600
+_blocked_until: dict[str, float] = {}
 
 
 async def search(client: httpx.AsyncClient, query: str, limit: int = 6) -> list[dict]:
-    """Web results as [{title, url, snippet}]. Raises httpx.HTTPError only if every engine fails."""
+    """Web results as [{title, url, snippet}]. Raises httpx.HTTPError only if no engine gave results and one failed."""
     error = None
     for i, (method, endpoint, field, parse) in enumerate(ENGINES):
+        if _blocked_until.get(endpoint, 0) > time.monotonic():
+            continue
         if i:
-            await asyncio.sleep(0.4)  # Yahoo's error bursts pass within seconds
+            await asyncio.sleep(PAUSE)
         try:
-            r = await (client.post(endpoint, data={field: query}) if method == "POST"
-                       else client.get(endpoint, params={field: query}))
+            r = await client.request(method, endpoint, headers={"Connection": "close"},
+                                     **{"data" if method == "POST" else "params": {field: query}})
             r.raise_for_status()
         except httpx.HTTPError as e:
             error = e
+            continue
+        if r.status_code == 202:
+            _blocked_until[endpoint] = time.monotonic() + BLOCK_SECONDS
             continue
         results = [x for x in parse(r.text) if x["url"].startswith("http") and "duckduckgo.com/y.js" not in x["url"]]  # no ads
         if results:

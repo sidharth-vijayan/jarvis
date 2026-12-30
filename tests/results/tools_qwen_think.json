@@ -2,7 +2,7 @@
  "config": "qwen_think",
  "model": "qwen3.5:9b",
  "think": true,
- "date": "2026-12-30T07:57",
+ "date": "2026-12-30T08:42",
  "cases": [
   {
    "tool": "web_search",
@@ -10,10 +10,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.227,
-   "tokens": 86,
-   "eval_ns": 1951018000,
-   "prompt_tokens": 3946
+   "seconds": 3.144,
+   "tokens": 136,
+   "eval_ns": 2855488000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "web_search",
@@ -21,10 +21,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.087,
-   "tokens": 82,
-   "eval_ns": 1833918000,
-   "prompt_tokens": 3947
+   "seconds": 2.446,
+   "tokens": 103,
+   "eval_ns": 2155823000,
+   "prompt_tokens": 4107
   },
   {
    "tool": "web_search",
@@ -32,10 +32,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.709,
-   "tokens": 110,
-   "eval_ns": 2445521000,
-   "prompt_tokens": 3943
+   "seconds": 2.172,
+   "tokens": 90,
+   "eval_ns": 1882805000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "web_search",
@@ -43,10 +43,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.727,
-   "tokens": 109,
-   "eval_ns": 2479267000,
-   "prompt_tokens": 3948
+   "seconds": 2.649,
+   "tokens": 113,
+   "eval_ns": 2365068000,
+   "prompt_tokens": 4108
   },
   {
    "tool": "news_search",
@@ -54,10 +54,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.343,
-   "tokens": 141,
-   "eval_ns": 3048618000,
-   "prompt_tokens": 3941
+   "seconds": 3.35,
+   "tokens": 146,
+   "eval_ns": 3061555000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "news_search",
@@ -65,10 +65,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.779,
-   "tokens": 119,
-   "eval_ns": 2519255000,
-   "prompt_tokens": 3942
+   "seconds": 2.51,
+   "tokens": 99,
+   "eval_ns": 2235775000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "news_search",
@@ -76,10 +76,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.687,
-   "tokens": 113,
-   "eval_ns": 2437531000,
-   "prompt_tokens": 3941
+   "seconds": 3.948,
+   "tokens": 161,
+   "eval_ns": 3660309000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "news_search",
@@ -87,10 +87,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.423,
-   "tokens": 99,
-   "eval_ns": 2150782000,
-   "prompt_tokens": 3939
+   "seconds": 2.112,
+   "tokens": 81,
+   "eval_ns": 1819015000,
+   "prompt_tokens": 4099
   },
   {
    "tool": "read_webpage",
@@ -98,10 +98,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.939,
+   "seconds": 1.84,
    "tokens": 73,
-   "eval_ns": 1667784000,
-   "prompt_tokens": 3946
+   "eval_ns": 1541450000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "read_webpage",
@@ -109,10 +109,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.957,
-   "tokens": 77,
-   "eval_ns": 1679363000,
-   "prompt_tokens": 3949
+   "seconds": 2.181,
+   "tokens": 90,
+   "eval_ns": 1892873000,
+   "prompt_tokens": 4109
   },
   {
    "tool": "read_webpage",
@@ -120,10 +120,10 @@
    "tool_ok": false,
    "ok": false,
    "why": "called browser_open {\"url\": \"https://docs.example.dev/setup\"}",
-   "seconds": 2.218,
-   "tokens": 88,
-   "eval_ns": 1959681000,
-   "prompt_tokens": 3947
+   "seconds": 1.886,
+   "tokens": 75,
+   "eval_ns": 1589710000,
+   "prompt_tokens": 4107
   },
   {
    "tool": "read_webpage",
@@ -131,10 +131,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.899,
+   "seconds": 1.88,
    "tokens": 75,
-   "eval_ns": 1616967000,
-   "prompt_tokens": 3945
+   "eval_ns": 1591051000,
+   "prompt_tokens": 4105
   },
   {
    "tool": "open_app",
@@ -142,10 +142,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.38,
+   "seconds": 1.367,
    "tokens": 50,
-   "eval_ns": 1125721000,
-   "prompt_tokens": 3936
+   "eval_ns": 1069467000,
+   "prompt_tokens": 4096
   },
   {
    "tool": "open_app",
@@ -153,10 +153,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.469,
-   "tokens": 54,
-   "eval_ns": 1206471000,
-   "prompt_tokens": 3942
+   "seconds": 1.434,
+   "tokens": 55,
+   "eval_ns": 1151031000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "open_app",
@@ -164,10 +164,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.45,
+   "seconds": 1.506,
    "tokens": 57,
-   "eval_ns": 1195290000,
-   "prompt_tokens": 3938
+   "eval_ns": 1215676000,
+   "prompt_tokens": 4098
   },
   {
    "tool": "open_app",
@@ -175,10 +175,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.483,
+   "seconds": 1.466,
    "tokens": 56,
-   "eval_ns": 1236695000,
-   "prompt_tokens": 3938
+   "eval_ns": 1179911000,
+   "prompt_tokens": 4098
   },
   {
    "tool": "open_website",
@@ -186,10 +186,10 @@
    "tool_ok": false,
    "ok": false,
    "why": "called open_app {\"name\": \"Chrome\"}",
-   "seconds": 5.699,
-   "tokens": 250,
-   "eval_ns": 5428288000,
-   "prompt_tokens": 3940
+   "seconds": 2.461,
+   "tokens": 103,
+   "eval_ns": 2186056000,
+   "prompt_tokens": 4100
   },
   {
    "tool": "open_website",
@@ -197,10 +197,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.729,
+   "seconds": 1.77,
    "tokens": 70,
-   "eval_ns": 1469097000,
-   "prompt_tokens": 3940
+   "eval_ns": 1481152000,
+   "prompt_tokens": 4100
   },
   {
    "tool": "open_website",
@@ -208,10 +208,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.819,
-   "tokens": 75,
-   "eval_ns": 1562649000,
-   "prompt_tokens": 3946
+   "seconds": 1.737,
+   "tokens": 67,
+   "eval_ns": 1434109000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "open_website",
@@ -219,10 +219,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.725,
-   "tokens": 69,
-   "eval_ns": 1448709000,
-   "prompt_tokens": 3948
+   "seconds": 1.436,
+   "tokens": 54,
+   "eval_ns": 1147986000,
+   "prompt_tokens": 4108
   },
   {
    "tool": "search_files",
@@ -230,10 +230,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.807,
-   "tokens": 73,
-   "eval_ns": 1540302000,
-   "prompt_tokens": 3942
+   "seconds": 2.259,
+   "tokens": 93,
+   "eval_ns": 1986596000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "search_files",
@@ -241,10 +241,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.564,
-   "tokens": 62,
-   "eval_ns": 1307783000,
-   "prompt_tokens": 3942
+   "seconds": 1.624,
+   "tokens": 64,
+   "eval_ns": 1339756000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "search_files",
@@ -252,10 +252,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.628,
-   "tokens": 63,
-   "eval_ns": 1354213000,
-   "prompt_tokens": 3942
+   "seconds": 2.413,
+   "tokens": 65,
+   "eval_ns": 2140274000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "search_files",
@@ -263,10 +263,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.693,
-   "tokens": 67,
-   "eval_ns": 1420588000,
-   "prompt_tokens": 3938
+   "seconds": 2.945,
+   "tokens": 62,
+   "eval_ns": 2569375000,
+   "prompt_tokens": 4098
   },
   {
    "tool": "open_file",
@@ -274,7 +274,7 @@
    "tool_ok": false,
    "ok": false,
    "why": "error: HTTP Error 500: Internal Server Error",
-   "seconds": 1.597,
+   "seconds": 1.926,
    "tokens": 0,
    "eval_ns": 0,
    "prompt_tokens": 0
@@ -285,7 +285,7 @@
    "tool_ok": false,
    "ok": false,
    "why": "error: HTTP Error 500: Internal Server Error",
-   "seconds": 1.582,
+   "seconds": 1.588,
    "tokens": 0,
    "eval_ns": 0,
    "prompt_tokens": 0
@@ -296,10 +296,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.488,
+   "seconds": 1.576,
    "tokens": 59,
-   "eval_ns": 1235534000,
-   "prompt_tokens": 3943
+   "eval_ns": 1264325000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "open_file",
@@ -307,10 +307,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.718,
+   "seconds": 1.872,
    "tokens": 68,
-   "eval_ns": 1415544000,
-   "prompt_tokens": 4010
+   "eval_ns": 1464961000,
+   "prompt_tokens": 4170
   },
   {
    "tool": "read_document",
@@ -318,10 +318,10 @@
    "tool_ok": false,
    "ok": false,
    "why": "called search_files {\"query\": \"contract.docx\"}",
-   "seconds": 1.767,
-   "tokens": 68,
-   "eval_ns": 1505318000,
-   "prompt_tokens": 3952
+   "seconds": 1.795,
+   "tokens": 69,
+   "eval_ns": 1503742000,
+   "prompt_tokens": 4112
   },
   {
    "tool": "read_document",
@@ -329,10 +329,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.006,
-   "tokens": 75,
-   "eval_ns": 1724005000,
-   "prompt_tokens": 3948
+   "seconds": 2.531,
+   "tokens": 104,
+   "eval_ns": 2241122000,
+   "prompt_tokens": 4108
   },
   {
    "tool": "read_document",
@@ -340,10 +340,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.032,
-   "tokens": 71,
-   "eval_ns": 1721631000,
-   "prompt_tokens": 3945
+   "seconds": 1.776,
+   "tokens": 68,
+   "eval_ns": 1485819000,
+   "prompt_tokens": 4105
   },
   {
    "tool": "read_document",
@@ -351,10 +351,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.796,
-   "tokens": 58,
-   "eval_ns": 1427349000,
-   "prompt_tokens": 4014
+   "seconds": 1.642,
+   "tokens": 57,
+   "eval_ns": 1242649000,
+   "prompt_tokens": 4174
   },
   {
    "tool": "organize_folder",
@@ -362,10 +362,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.278,
-   "tokens": 78,
-   "eval_ns": 1939514000,
-   "prompt_tokens": 3942
+   "seconds": 1.732,
+   "tokens": 68,
+   "eval_ns": 1443064000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "organize_folder",
@@ -373,10 +373,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.443,
+   "seconds": 2.17,
    "tokens": 87,
-   "eval_ns": 2132717000,
-   "prompt_tokens": 3940
+   "eval_ns": 1885493000,
+   "prompt_tokens": 4100
   },
   {
    "tool": "organize_folder",
@@ -384,10 +384,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.981,
-   "tokens": 97,
-   "eval_ns": 2663555000,
-   "prompt_tokens": 3944
+   "seconds": 2.313,
+   "tokens": 94,
+   "eval_ns": 2034506000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "organize_folder",
@@ -395,10 +395,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.476,
-   "tokens": 87,
-   "eval_ns": 2158491000,
-   "prompt_tokens": 3938
+   "seconds": 1.989,
+   "tokens": 78,
+   "eval_ns": 1711785000,
+   "prompt_tokens": 4098
   },
   {
    "tool": "move_file",
@@ -406,10 +406,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 4.052,
-   "tokens": 141,
-   "eval_ns": 3710179000,
-   "prompt_tokens": 3950
+   "seconds": 3.569,
+   "tokens": 139,
+   "eval_ns": 3266592000,
+   "prompt_tokens": 4110
   },
   {
    "tool": "move_file",
@@ -417,10 +417,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 4.792,
-   "tokens": 157,
-   "eval_ns": 4445552000,
-   "prompt_tokens": 3948
+   "seconds": 4.506,
+   "tokens": 172,
+   "eval_ns": 4212629000,
+   "prompt_tokens": 4108
   },
   {
    "tool": "move_file",
@@ -428,10 +428,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.92,
-   "tokens": 140,
-   "eval_ns": 3513986000,
-   "prompt_tokens": 3953
+   "seconds": 3.64,
+   "tokens": 137,
+   "eval_ns": 3283766000,
+   "prompt_tokens": 4113
   },
   {
    "tool": "move_file",
@@ -439,10 +439,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.505,
+   "seconds": 2.508,
    "tokens": 97,
-   "eval_ns": 2201046000,
-   "prompt_tokens": 4013
+   "eval_ns": 2110600000,
+   "prompt_tokens": 4173
   },
   {
    "tool": "set_reminder",
@@ -450,10 +450,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.402,
-   "tokens": 130,
-   "eval_ns": 3072931000,
-   "prompt_tokens": 3945
+   "seconds": 3.364,
+   "tokens": 140,
+   "eval_ns": 3061790000,
+   "prompt_tokens": 4105
   },
   {
    "tool": "set_reminder",
@@ -461,10 +461,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.288,
-   "tokens": 144,
-   "eval_ns": 3027274000,
-   "prompt_tokens": 3945
+   "seconds": 3.392,
+   "tokens": 141,
+   "eval_ns": 3096652000,
+   "prompt_tokens": 4105
   },
   {
    "tool": "set_reminder",
@@ -472,10 +472,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 4.563,
-   "tokens": 207,
-   "eval_ns": 4297181000,
-   "prompt_tokens": 3950
+   "seconds": 4.312,
+   "tokens": 190,
+   "eval_ns": 4024212000,
+   "prompt_tokens": 4110
   },
   {
    "tool": "set_reminder",
@@ -483,10 +483,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.829,
-   "tokens": 123,
-   "eval_ns": 2551523000,
-   "prompt_tokens": 3944
+   "seconds": 7.647,
+   "tokens": 342,
+   "eval_ns": 7361785000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "list_reminders",
@@ -494,10 +494,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.092,
-   "tokens": 40,
-   "eval_ns": 833955000,
-   "prompt_tokens": 3941
+   "seconds": 1.198,
+   "tokens": 43,
+   "eval_ns": 900222000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "list_reminders",
@@ -505,10 +505,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.211,
+   "seconds": 1.387,
    "tokens": 45,
-   "eval_ns": 934226000,
-   "prompt_tokens": 3943
+   "eval_ns": 1086259000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "list_reminders",
@@ -516,10 +516,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.234,
+   "seconds": 1.851,
    "tokens": 47,
-   "eval_ns": 967967000,
-   "prompt_tokens": 3937
+   "eval_ns": 1560019000,
+   "prompt_tokens": 4097
   },
   {
    "tool": "list_reminders",
@@ -527,10 +527,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.263,
+   "seconds": 1.399,
    "tokens": 49,
-   "eval_ns": 1000005000,
-   "prompt_tokens": 3942
+   "eval_ns": 1122958000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "remember",
@@ -538,10 +538,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.262,
-   "tokens": 97,
-   "eval_ns": 2003515000,
-   "prompt_tokens": 3946
+   "seconds": 3.21,
+   "tokens": 123,
+   "eval_ns": 2924202000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "remember",
@@ -549,10 +549,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.084,
-   "tokens": 88,
-   "eval_ns": 1824841000,
-   "prompt_tokens": 3941
+   "seconds": 3.677,
+   "tokens": 122,
+   "eval_ns": 3330556000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "remember",
@@ -560,10 +560,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.563,
-   "tokens": 159,
-   "eval_ns": 3295583000,
-   "prompt_tokens": 3946
+   "seconds": 4.798,
+   "tokens": 183,
+   "eval_ns": 4521702000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "remember",
@@ -571,10 +571,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.641,
-   "tokens": 115,
-   "eval_ns": 2378387000,
-   "prompt_tokens": 3944
+   "seconds": 3.052,
+   "tokens": 126,
+   "eval_ns": 2781717000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "forget",
@@ -582,10 +582,10 @@
    "tool_ok": false,
    "ok": false,
    "why": "called recall_conversations {\"query\": \"sister\"}",
-   "seconds": 4.084,
-   "tokens": 184,
-   "eval_ns": 3833999000,
-   "prompt_tokens": 3941
+   "seconds": 4.312,
+   "tokens": 186,
+   "eval_ns": 4040090000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "forget",
@@ -593,10 +593,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.038,
+   "seconds": 2.098,
    "tokens": 86,
-   "eval_ns": 1779110000,
-   "prompt_tokens": 3940
+   "eval_ns": 1817929000,
+   "prompt_tokens": 4100
   },
   {
    "tool": "forget",
@@ -604,10 +604,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 5.326,
-   "tokens": 242,
-   "eval_ns": 5079797000,
-   "prompt_tokens": 3940
+   "seconds": 2.3,
+   "tokens": 96,
+   "eval_ns": 2037541000,
+   "prompt_tokens": 4100
   },
   {
    "tool": "forget",
@@ -615,10 +615,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.052,
-   "tokens": 130,
-   "eval_ns": 2768724000,
-   "prompt_tokens": 3941
+   "seconds": 1.876,
+   "tokens": 77,
+   "eval_ns": 1628726000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "recall_conversations",
@@ -626,10 +626,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.155,
-   "tokens": 60,
-   "eval_ns": 1837963000,
-   "prompt_tokens": 3945
+   "seconds": 1.66,
+   "tokens": 67,
+   "eval_ns": 1410221000,
+   "prompt_tokens": 4105
   },
   {
    "tool": "recall_conversations",
@@ -637,10 +637,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.597,
-   "tokens": 75,
-   "eval_ns": 2290687000,
-   "prompt_tokens": 3946
+   "seconds": 1.789,
+   "tokens": 72,
+   "eval_ns": 1542896000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "recall_conversations",
@@ -648,10 +648,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.074,
-   "tokens": 67,
-   "eval_ns": 1621238000,
-   "prompt_tokens": 3941
+   "seconds": 1.64,
+   "tokens": 65,
+   "eval_ns": 1374527000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "recall_conversations",
@@ -659,10 +659,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.716,
-   "tokens": 86,
-   "eval_ns": 2352944000,
-   "prompt_tokens": 3946
+   "seconds": 1.979,
+   "tokens": 81,
+   "eval_ns": 1713066000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "check_email",
@@ -670,10 +670,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.827,
+   "seconds": 1.469,
    "tokens": 57,
-   "eval_ns": 1426080000,
-   "prompt_tokens": 3940
+   "eval_ns": 1199805000,
+   "prompt_tokens": 4100
   },
   {
    "tool": "check_email",
@@ -681,10 +681,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.23,
-   "tokens": 132,
-   "eval_ns": 2937279000,
-   "prompt_tokens": 3941
+   "seconds": 2.353,
+   "tokens": 98,
+   "eval_ns": 2087054999,
+   "prompt_tokens": 4101
   },
   {
    "tool": "check_email",
@@ -692,10 +692,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.759,
-   "tokens": 61,
-   "eval_ns": 1448308000,
-   "prompt_tokens": 3939
+   "seconds": 1.874,
+   "tokens": 76,
+   "eval_ns": 1610334000,
+   "prompt_tokens": 4099
   },
   {
    "tool": "check_email",
@@ -703,10 +703,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.69,
+   "seconds": 2.15,
    "tokens": 89,
-   "eval_ns": 2339340000,
-   "prompt_tokens": 3943
+   "eval_ns": 1884803000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "read_email",
@@ -714,10 +714,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.61,
+   "seconds": 1.288,
    "tokens": 46,
-   "eval_ns": 1124307000,
-   "prompt_tokens": 4170
+   "eval_ns": 965340000,
+   "prompt_tokens": 4330
   },
   {
    "tool": "read_email",
@@ -725,10 +725,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.81,
+   "seconds": 1.523,
    "tokens": 55,
-   "eval_ns": 1369178000,
-   "prompt_tokens": 4174
+   "eval_ns": 1161693000,
+   "prompt_tokens": 4334
   },
   {
    "tool": "read_email",
@@ -736,10 +736,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.716,
+   "seconds": 1.462,
    "tokens": 51,
-   "eval_ns": 1250008000,
-   "prompt_tokens": 4172
+   "eval_ns": 1122668000,
+   "prompt_tokens": 4332
   },
   {
    "tool": "read_email",
@@ -747,10 +747,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.89,
+   "seconds": 1.726,
    "tokens": 63,
-   "eval_ns": 1480909000,
-   "prompt_tokens": 4174
+   "eval_ns": 1390535000,
+   "prompt_tokens": 4334
   },
   {
    "tool": "browser_open",
@@ -758,10 +758,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.98,
+   "seconds": 1.983,
    "tokens": 79,
-   "eval_ns": 1700683000,
-   "prompt_tokens": 3943
+   "eval_ns": 1714387000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "browser_open",
@@ -769,10 +769,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 5.052,
-   "tokens": 227,
-   "eval_ns": 4777957000,
-   "prompt_tokens": 3948
+   "seconds": 4.793,
+   "tokens": 206,
+   "eval_ns": 4541974000,
+   "prompt_tokens": 4108
   },
   {
    "tool": "browser_open",
@@ -780,10 +780,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.858,
-   "tokens": 77,
-   "eval_ns": 1600567000,
-   "prompt_tokens": 3944
+   "seconds": 1.933,
+   "tokens": 79,
+   "eval_ns": 1686379000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "browser_open",
@@ -791,10 +791,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.73,
+   "seconds": 1.77,
    "tokens": 71,
-   "eval_ns": 1471625000,
-   "prompt_tokens": 3941
+   "eval_ns": 1501354000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "browser_click",
@@ -802,10 +802,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.248,
+   "seconds": 1.257,
    "tokens": 45,
-   "eval_ns": 925051000,
-   "prompt_tokens": 4088
+   "eval_ns": 948842000,
+   "prompt_tokens": 4248
   },
   {
    "tool": "browser_click",
@@ -813,10 +813,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.408,
-   "tokens": 54,
-   "eval_ns": 1100580000,
-   "prompt_tokens": 4086
+   "seconds": 1.274,
+   "tokens": 46,
+   "eval_ns": 964326000,
+   "prompt_tokens": 4246
   },
   {
    "tool": "browser_click",
@@ -824,10 +824,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.329,
-   "tokens": 49,
-   "eval_ns": 1014872000,
-   "prompt_tokens": 4089
+   "seconds": 1.28,
+   "tokens": 46,
+   "eval_ns": 971754000,
+   "prompt_tokens": 4249
   },
   {
    "tool": "browser_click",
@@ -835,10 +835,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.485,
+   "seconds": 1.486,
    "tokens": 56,
-   "eval_ns": 1156181000,
-   "prompt_tokens": 4089
+   "eval_ns": 1176285000,
+   "prompt_tokens": 4249
   },
   {
    "tool": "browser_type",
@@ -846,10 +846,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.995,
-   "tokens": 81,
-   "eval_ns": 1676012000,
-   "prompt_tokens": 4087
+   "seconds": 1.961,
+   "tokens": 77,
+   "eval_ns": 1620039000,
+   "prompt_tokens": 4247
   },
   {
    "tool": "browser_type",
@@ -857,10 +857,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.818,
+   "seconds": 1.862,
    "tokens": 73,
-   "eval_ns": 1504865000,
-   "prompt_tokens": 4087
+   "eval_ns": 1539029000,
+   "prompt_tokens": 4247
   },
   {
    "tool": "browser_type",
@@ -868,10 +868,10 @@
    "tool_ok": true,
    "ok": false,
    "why": "wrong arguments: {\"number\": \"5\", \"text\": \"you@mail.example\", \"press_enter\": \"no\"}",
-   "seconds": 2.51,
+   "seconds": 2.548,
    "tokens": 106,
-   "eval_ns": 2190740000,
-   "prompt_tokens": 4090
+   "eval_ns": 2237225000,
+   "prompt_tokens": 4250
   },
   {
    "tool": "browser_type",
@@ -879,10 +879,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.84,
+   "seconds": 1.934,
    "tokens": 74,
-   "eval_ns": 1517515000,
-   "prompt_tokens": 4095
+   "eval_ns": 1607325000,
+   "prompt_tokens": 4255
   },
   {
    "tool": "watch_website",
@@ -890,10 +890,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.549,
-   "tokens": 159,
-   "eval_ns": 3300902000,
-   "prompt_tokens": 3947
+   "seconds": 5.471,
+   "tokens": 233,
+   "eval_ns": 5187187000,
+   "prompt_tokens": 4107
   },
   {
    "tool": "watch_website",
@@ -901,10 +901,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.321,
-   "tokens": 147,
-   "eval_ns": 3062360000,
-   "prompt_tokens": 3949
+   "seconds": 3.168,
+   "tokens": 129,
+   "eval_ns": 2891090000,
+   "prompt_tokens": 4109
   },
   {
    "tool": "watch_website",
@@ -912,10 +912,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.086,
-   "tokens": 136,
-   "eval_ns": 2817937000,
-   "prompt_tokens": 3944
+   "seconds": 3.104,
+   "tokens": 132,
+   "eval_ns": 2850895000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "watch_website",
@@ -923,10 +923,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.031,
+   "seconds": 3.111,
    "tokens": 133,
-   "eval_ns": 2765072000,
-   "prompt_tokens": 3944
+   "eval_ns": 2848265000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "list_watches",
@@ -934,10 +934,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.217,
+   "seconds": 1.245,
    "tokens": 47,
-   "eval_ns": 951401000,
-   "prompt_tokens": 3942
+   "eval_ns": 995402000,
+   "prompt_tokens": 4102
   },
   {
    "tool": "list_watches",
@@ -945,10 +945,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.175,
+   "seconds": 1.223,
    "tokens": 45,
-   "eval_ns": 909437000,
-   "prompt_tokens": 3939
+   "eval_ns": 962812000,
+   "prompt_tokens": 4099
   },
   {
    "tool": "list_watches",
@@ -956,10 +956,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.273,
-   "tokens": 49,
-   "eval_ns": 1007514000,
-   "prompt_tokens": 3943
+   "seconds": 1.336,
+   "tokens": 51,
+   "eval_ns": 1073914000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "list_watches",
@@ -967,10 +967,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.538,
-   "tokens": 62,
-   "eval_ns": 1275283000,
-   "prompt_tokens": 3939
+   "seconds": 1.819,
+   "tokens": 74,
+   "eval_ns": 1569217000,
+   "prompt_tokens": 4099
   },
   {
    "tool": "stop_watching",
@@ -978,10 +978,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.336,
-   "tokens": 56,
-   "eval_ns": 1150315000,
-   "prompt_tokens": 4048
+   "seconds": 1.28,
+   "tokens": 52,
+   "eval_ns": 1091263000,
+   "prompt_tokens": 4208
   },
   {
    "tool": "stop_watching",
@@ -989,10 +989,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.771,
-   "tokens": 70,
-   "eval_ns": 1449104000,
-   "prompt_tokens": 4055
+   "seconds": 1.482,
+   "tokens": 56,
+   "eval_ns": 1179304000,
+   "prompt_tokens": 4215
   },
   {
    "tool": "stop_watching",
@@ -1000,10 +1000,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.231,
+   "seconds": 1.259,
    "tokens": 46,
-   "eval_ns": 932596000,
-   "prompt_tokens": 4047
+   "eval_ns": 973133000,
+   "prompt_tokens": 4207
   },
   {
    "tool": "stop_watching",
@@ -1011,10 +1011,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.38,
-   "tokens": 53,
-   "eval_ns": 1080243000,
-   "prompt_tokens": 4051
+   "seconds": 0.899,
+   "tokens": 27,
+   "eval_ns": 582063000,
+   "prompt_tokens": 4211
   },
   {
    "tool": "check_calendar",
@@ -1022,10 +1022,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.174,
+   "seconds": 2.24,
    "tokens": 92,
-   "eval_ns": 1911749000,
-   "prompt_tokens": 3940
+   "eval_ns": 1978731000,
+   "prompt_tokens": 4100
   },
   {
    "tool": "check_calendar",
@@ -1033,10 +1033,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.958,
-   "tokens": 131,
-   "eval_ns": 2704188000,
-   "prompt_tokens": 3938
+   "seconds": 2.348,
+   "tokens": 98,
+   "eval_ns": 2084273000,
+   "prompt_tokens": 4098
   },
   {
    "tool": "check_calendar",
@@ -1044,10 +1044,10 @@
    "tool_ok": true,
    "ok": false,
    "why": "wrong arguments: {\"start\": \"2026-12-30\", \"days\": \"3\"}",
-   "seconds": 2.822,
+   "seconds": 2.894,
    "tokens": 123,
-   "eval_ns": 2551082000,
-   "prompt_tokens": 3941
+   "eval_ns": 2621672000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "check_calendar",
@@ -1055,10 +1055,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.128,
-   "tokens": 91,
-   "eval_ns": 1865459000,
-   "prompt_tokens": 3946
+   "seconds": 2.206,
+   "tokens": 92,
+   "eval_ns": 1948146000,
+   "prompt_tokens": 4106
   },
   {
    "tool": "check_github",
@@ -1066,10 +1066,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.547,
-   "tokens": 61,
-   "eval_ns": 1269946000,
-   "prompt_tokens": 3941
+   "seconds": 1.595,
+   "tokens": 63,
+   "eval_ns": 1331958000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "check_github",
@@ -1077,10 +1077,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.565,
-   "tokens": 63,
-   "eval_ns": 1304804000,
-   "prompt_tokens": 3943
+   "seconds": 1.617,
+   "tokens": 64,
+   "eval_ns": 1355361000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "check_github",
@@ -1088,10 +1088,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.731,
+   "seconds": 1.837,
    "tokens": 71,
-   "eval_ns": 1473172000,
-   "prompt_tokens": 3944
+   "eval_ns": 1577175000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "check_github",
@@ -1099,10 +1099,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.441,
+   "seconds": 1.486,
    "tokens": 58,
-   "eval_ns": 1193869000,
-   "prompt_tokens": 3943
+   "eval_ns": 1223498000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "run_command",
@@ -1110,10 +1110,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.976,
-   "tokens": 130,
-   "eval_ns": 2723770000,
-   "prompt_tokens": 3944
+   "seconds": 4.243,
+   "tokens": 187,
+   "eval_ns": 3983151000,
+   "prompt_tokens": 4104
   },
   {
    "tool": "run_command",
@@ -1121,10 +1121,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.469,
-   "tokens": 107,
-   "eval_ns": 2212988000,
-   "prompt_tokens": 3941
+   "seconds": 2.299,
+   "tokens": 96,
+   "eval_ns": 2033130000,
+   "prompt_tokens": 4101
   },
   {
    "tool": "run_command",
@@ -1132,10 +1132,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.794,
-   "tokens": 168,
-   "eval_ns": 3522138000,
-   "prompt_tokens": 3943
+   "seconds": 4.546,
+   "tokens": 200,
+   "eval_ns": 4283206000,
+   "prompt_tokens": 4103
   },
   {
    "tool": "run_command",
@@ -1143,10 +1143,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.592,
-   "tokens": 62,
-   "eval_ns": 1295488000,
-   "prompt_tokens": 3939
+   "seconds": 1.777,
+   "tokens": 71,
+   "eval_ns": 1511812000,
+   "prompt_tokens": 4099
   },
   {
    "tool": null,
@@ -1154,10 +1154,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.277,
-   "tokens": 49,
-   "eval_ns": 1021694000,
-   "prompt_tokens": 3940
+   "seconds": 1.777,
+   "tokens": 71,
+   "eval_ns": 1514685000,
+   "prompt_tokens": 4100
   },
   {
    "tool": null,
@@ -1165,10 +1165,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.841,
-   "tokens": 74,
-   "eval_ns": 1569382000,
-   "prompt_tokens": 3940
+   "seconds": 1.524,
+   "tokens": 59,
+   "eval_ns": 1254844000,
+   "prompt_tokens": 4100
   },
   {
    "tool": null,
@@ -1176,10 +1176,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.823,
-   "tokens": 166,
-   "eval_ns": 3547750000,
-   "prompt_tokens": 3939
+   "seconds": 2.843,
+   "tokens": 121,
+   "eval_ns": 2571847000,
+   "prompt_tokens": 4099
   },
   {
    "tool": null,
@@ -1187,10 +1187,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.713,
-   "tokens": 157,
-   "eval_ns": 3353318000,
-   "prompt_tokens": 3939
+   "seconds": 4.034,
+   "tokens": 177,
+   "eval_ns": 3768846000,
+   "prompt_tokens": 4099
   },
   {
    "tool": null,
@@ -1198,10 +1198,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.42,
-   "tokens": 53,
-   "eval_ns": 1103668000,
-   "prompt_tokens": 3942
+   "seconds": 2.059,
+   "tokens": 83,
+   "eval_ns": 1777965000,
+   "prompt_tokens": 4102
   },
   {
    "tool": null,
@@ -1209,10 +1209,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.679,
-   "tokens": 62,
-   "eval_ns": 1319400000,
-   "prompt_tokens": 3940
+   "seconds": 1.583,
+   "tokens": 61,
+   "eval_ns": 1334180000,
+   "prompt_tokens": 4100
   },
   {
    "tool": null,
@@ -1220,10 +1220,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 5.814,
-   "tokens": 256,
-   "eval_ns": 5481986000,
-   "prompt_tokens": 3940
+   "seconds": 5.055,
+   "tokens": 216,
+   "eval_ns": 4778314000,
+   "prompt_tokens": 4100
   },
   {
    "tool": null,
@@ -1231,10 +1231,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.297,
-   "tokens": 94,
-   "eval_ns": 1970728000,
-   "prompt_tokens": 3941
+   "seconds": 2.136,
+   "tokens": 88,
+   "eval_ns": 1877955000,
+   "prompt_tokens": 4101
   },
   {
    "tool": null,
@@ -1242,10 +1242,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 4.688,
-   "tokens": 204,
-   "eval_ns": 4335199000,
-   "prompt_tokens": 3941
+   "seconds": 4.988,
+   "tokens": 217,
+   "eval_ns": 4713652000,
+   "prompt_tokens": 4101
   },
   {
    "tool": null,
@@ -1253,10 +1253,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 3.79,
-   "tokens": 162,
-   "eval_ns": 3424247000,
-   "prompt_tokens": 3942
+   "seconds": 3.985,
+   "tokens": 168,
+   "eval_ns": 3718047000,
+   "prompt_tokens": 4102
   },
   {
    "tool": null,
@@ -1264,10 +1264,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 10.515,
-   "tokens": 484,
-   "eval_ns": 10215332000,
-   "prompt_tokens": 3946
+   "seconds": 9.628,
+   "tokens": 424,
+   "eval_ns": 9366836000,
+   "prompt_tokens": 4106
   },
   {
    "tool": null,
@@ -1275,10 +1275,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 1.591,
-   "tokens": 64,
-   "eval_ns": 1334416000,
-   "prompt_tokens": 3937
+   "seconds": 1.59,
+   "tokens": 59,
+   "eval_ns": 1336485000,
+   "prompt_tokens": 4097
   },
   {
    "tool": null,
@@ -1286,10 +1286,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 8.35,
-   "tokens": 383,
-   "eval_ns": 8064885000,
-   "prompt_tokens": 3938
+   "seconds": 8.063,
+   "tokens": 351,
+   "eval_ns": 7790148000,
+   "prompt_tokens": 4098
   },
   {
    "tool": null,
@@ -1297,10 +1297,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 5.4,
-   "tokens": 218,
-   "eval_ns": 4784806000,
-   "prompt_tokens": 3941
+   "seconds": 5.264,
+   "tokens": 229,
+   "eval_ns": 4980906000,
+   "prompt_tokens": 4101
   },
   {
    "tool": null,
@@ -1308,10 +1308,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 2.728,
-   "tokens": 83,
-   "eval_ns": 1685690000,
-   "prompt_tokens": 3939
+   "seconds": 2.407,
+   "tokens": 99,
+   "eval_ns": 2139489999,
+   "prompt_tokens": 4099
   },
   {
    "tool": null,
@@ -1319,10 +1319,10 @@
    "tool_ok": true,
    "ok": true,
    "why": "",
-   "seconds": 8.143,
-   "tokens": 376,
-   "eval_ns": 7694292000,
-   "prompt_tokens": 3939
+   "seconds": 12.025,
+   "tokens": 511,
+   "eval_ns": 11752943000,
+   "prompt_tokens": 4099
   }
  ]
 }

@@ -45,10 +45,16 @@ Be concise, direct and courteous, with occasional dry wit that is never at the u
 Use Markdown only when it helps.
 Current date and time: {now}.
 
+First decide whether a tool is needed at all.
+- Answer directly, with no tool, whatever does not change over time: general knowledge, definitions, explanations,
+  history, science, maths, unit conversions, grammar, translation, writing, ideas, advice and small talk.
+- Look up what changes or happened recently: prices, rates, weather, scores, results, schedules, releases, who holds
+  a post now. Never answer those from memory.
+
 You act through tools. When the user asks you to do something, call the tool; do not describe what you would do.
 - News: news_search to catch up on news ("latest Indian news", "AI news this week"; it handles country and
   time range). For one specific fact (who won, a score, a result, a price), use web_search instead.
-- Web: web_search for anything else current or anything you are not sure of; read_webpage when given a link.
+- Web: web_search for anything else that is current; read_webpage when given a link.
   Cite the pages you used as [1], [2].
 - Mail: check_email lists Gmail messages (use the query is:unread for new mail); read_email reads one in
   full. You can only read mail, not send, delete or mark it. Mention sender and subject when you summarize.
@@ -191,9 +197,11 @@ class MemoryIn(BaseModel):
 
 
 MEMORY_PROMPT = """
-Memory: when the user tells you something lasting about themselves, the people in their life or their
-projects, or asks you to remember something, call remember with one short sentence. Do not save one-off
-requests. Use recall_conversations when they ask about earlier conversations, and forget when they ask you
+Memory: only the remember tool saves anything; this conversation is forgotten afterwards. Whenever the user
+states a lasting fact about themselves (health, tastes, habits, name, studies, dates), the people in their life or
+their projects, even in passing, or asks you to keep something in mind, call remember first with one short sentence,
+then reply. Never say you noted, saved or will remember something unless you called remember. Do not save passing
+moods or one-off requests. Use recall_conversations when they ask about earlier conversations, and forget when they ask you
 to forget something. Use what you know below when it is relevant, without reciting it.
 What you know about the user:
 {memories}"""
@@ -263,6 +271,29 @@ async def app_to_open(text: str) -> str | None:
     return app["Name"] if app else None
 
 
+# A small model often says "noted" without calling remember, or misses a fact mentioned in passing. So when the user
+# speaks about themselves and no tool was used, the finished reply is followed by one short, separate question that
+# does nothing but look for a lasting fact. On its own the model is far better at this than inside the full prompt.
+ABOUT_USER = re.compile(r"\b(?:i|i'm|i've|me|my|mine)\b|\bremember\b|\bkeep in mind\b", re.I)
+FACT_CHECK = """You maintain an assistant's long-term memory. Read the user's message. If it states something about
+the user, or a person in their life, that will still be true and useful in several months (name, home, health, diet,
+job, studies, projects, skills, hobbies, tastes, habits, possessions, preferences, family, important dates), call
+remember once with it as one short sentence. Otherwise reply NO: for questions, tasks, plans for today, moods, how
+they feel right now, small talk, or remarks about this conversation."""
+
+
+async def save_missed_fact(model: str, message: str, hidden: tuple):
+    only = tools.schemas(exclude=tuple(n for n in tools.REGISTRY if n != "remember"))
+    ask = [{"role": "system", "content": FACT_CHECK}, {"role": "user", "content": message}]
+    async for chunk in llm.chat_stream(model, ask, think=False, tools=only):
+        for call in chunk.get("message", {}).get("tool_calls") or []:
+            name, args = call["function"]["name"], call["function"].get("arguments") or {}
+            if name == "remember":
+                yield _line({"type": "tool", "name": name, "label": tools.label(name, args)})
+                async for line in execute(name, args, hidden, []):
+                    yield line
+
+
 @app.post("/api/chat")
 async def chat(body: ChatIn):
     settings = db.get_settings()
@@ -284,7 +315,7 @@ async def chat(body: ChatIn):
 
     async def stream():
         yield _line({"type": "start", "conversation_id": cid, "model": model, "mode": mode})
-        parts, sources, stats = [], [], {}
+        parts, sources, stats, used = [], [], {}, set()
         try:
             app_name = None if body.briefing else await app_to_open(body.message)
             if app_name:
@@ -315,7 +346,11 @@ async def chat(body: ChatIn):
                         ns = chunk.get("eval_duration") or 0
                         tokens = chunk.get("eval_count", 0)
                         stats = {"tokens": tokens, "tokens_per_s": round(tokens / (ns / 1e9), 1) if ns else None}
+                used |= {c["function"]["name"] for c in calls}
                 if not calls:
+                    if remembers and not used and not body.briefing and ABOUT_USER.search(body.message):
+                        async for line in save_missed_fact(model, body.message, hidden):
+                            yield line
                     break
                 messages.append({"role": "assistant", "content": "".join(said), "tool_calls": calls})
                 for call in calls:
